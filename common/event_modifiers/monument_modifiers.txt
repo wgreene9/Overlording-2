@@ -1,0 +1,3864 @@
+kiel_canal1 = {
+	
+			global_trade_power = 0.02
+		
+}
+
+kiel_canal2 = {
+	
+			global_trade_power = 0.03
+		
+}
+
+kiel_canal3 = {
+	
+			global_trade_power = 0.05
+		
+}
+
+suez_canal1 = {
+	
+			global_trade_power = 0.02
+		
+}
+
+suez_canal2 = {
+	
+			global_trade_power = 0.03
+		
+}
+
+suez_canal3 = {
+	
+			global_trade_power = 0.05
+		
+}
+
+panama_canal1 = {
+	
+			global_trade_power = 0.02
+		
+}
+
+panama_canal2 = {
+	
+			global_trade_power = 0.03
+		
+}
+
+panama_canal3 = {
+	
+			global_trade_power = 0.05
+		
+}
+
+hagia_sophia1 = {
+	
+			tolerance_own = 0.25
+			tolerance_heretic = 0.25
+			church_loyalty_modifier = 0.05
+		
+}
+
+hagia_sophia2 = {
+	
+			tolerance_own = 0.5
+			tolerance_heretic = 0.5
+			monthly_piety_accelerator = 0.001
+			yearly_patriarch_authority = 0.002
+			papal_influence = 0.5
+			church_loyalty_modifier = 0.1
+		
+}
+
+hagia_sophia3 = {
+	
+			tolerance_own = 1
+			tolerance_heretic = 1
+			monthly_piety_accelerator = 0.002
+			yearly_patriarch_authority = 0.005
+			papal_influence = 1
+			church_loyalty_modifier = 0.15
+		
+}
+
+stonehenge1 = {
+	
+			tolerance_heretic = 0.5
+			tolerance_heathen = 0.5	
+		
+}
+
+stonehenge2 = {
+	
+			tolerance_heretic = 0.5
+			tolerance_heathen = 0.5	
+			stability_cost_modifier = -0.1
+		
+}
+
+stonehenge3 = {
+	
+			tolerance_heretic = 1
+			tolerance_heathen = 1						
+			stability_cost_modifier = -0.25
+			global_missionary_strength = 0.01
+		
+}
+
+tower_of_london1 = {
+	
+			army_tradition = 0.25
+		
+}
+
+tower_of_london2 = {
+	
+			army_tradition = 0.25
+			prestige = 0.25
+		
+}
+
+tower_of_london3 = {
+	
+			army_tradition = 0.5
+			prestige = 0.5
+		
+}
+
+buddha_statues1 = {
+	
+			culture_conversion_cost = -0.1
+			global_missionary_strength = 0.01
+		
+}
+
+buddha_statues2 = {
+	
+			culture_conversion_cost = -0.10
+			global_missionary_strength = 0.01
+			missionaries = 1
+		
+}
+
+buddha_statues3 = {
+	
+			culture_conversion_cost = -0.25
+			global_missionary_strength = 0.01
+			missionaries = 1
+			idea_cost = -0.05
+		
+}
+
+parthenon1 = {
+	
+			advisor_cost = -0.10
+		
+}
+
+parthenon2 = {
+	
+			advisor_cost = -0.1
+			advisor_pool = 1
+		
+}
+
+parthenon3 = {
+	
+			advisor_cost = -0.2
+			advisor_pool = 1
+			yearly_corruption = -0.1
+		
+}
+
+forbidden_city1 = {
+	
+			yearly_absolutism = 0.25
+			imperial_mandate = 0.03
+		
+}
+
+forbidden_city2 = {
+	
+			yearly_absolutism = 0.5
+			imperial_mandate = 0.03
+			prestige_decay = -0.01
+		
+}
+
+forbidden_city3 = {
+	
+			yearly_absolutism = 0.5
+			imperial_mandate = 0.05
+			prestige_decay = -0.02
+		
+}
+
+angkor_wat1 = {
+	
+			yearly_karma_decay = 0.05  #(buddhist)
+			technology_cost = -0.05
+		
+}
+
+angkor_wat2 = {
+	
+			yearly_karma_decay = 0.1  #(buddhist)
+			technology_cost = -0.1
+		
+}
+
+angkor_wat3 = {
+	
+			yearly_karma_decay = 0.15  #(buddhist)
+			technology_cost = -0.10
+		
+}
+
+petra1 = {
+	
+			diplomatic_reputation = 1
+			envoy_travel_time = -0.20
+		
+}
+
+petra2 = {
+	
+			diplomatic_reputation = 1
+			envoy_travel_time = -0.25
+			fabricate_claims_cost = -0.1
+		
+}
+
+petra3 = {
+	
+			diplomatic_reputation = 2
+			envoy_travel_time = -0.33
+			diplomatic_upkeep = 1
+			fabricate_claims_cost = -0.2
+		
+}
+
+cologne_cathedral1 = {
+	
+			papal_influence = 0.5
+			monthly_fervor_increase = 0.25
+			church_power_modifier = 0.05
+			enforce_religion_cost = -0.1
+		
+}
+
+cologne_cathedral2 = {
+	
+			papal_influence = 1
+			monthly_fervor_increase = 0.5
+			church_power_modifier = 0.1
+			enforce_religion_cost = -0.25
+		
+}
+
+cologne_cathedral3 = {
+	
+			papal_influence = 2
+			monthly_fervor_increase = 1
+			church_power_modifier = 0.15
+			enforce_religion_cost = -0.33
+		
+}
+
+kremlin3 = {
+	
+			global_regiment_cost = -0.1
+		
+}
+
+machu_picchu1 = {
+	
+			idea_cost = -0.05
+		
+}
+
+machu_picchu2 = {
+	
+			idea_cost = -0.1
+			reform_progress_growth = 0.1			
+		
+}
+
+machu_picchu3 = {
+	
+			idea_cost = -0.15
+			reform_progress_growth = 0.1
+			mercantilism_cost = -0.15
+		
+}
+
+chichen_itza1 = {
+	
+			manpower_recovery_speed = 0.1
+			global_regiment_recruit_speed = -0.1
+		
+}
+
+chichen_itza2 = {
+	
+			manpower_recovery_speed = 0.15
+			global_regiment_recruit_speed = -0.3
+		
+}
+
+chichen_itza3 = {
+	
+			manpower_recovery_speed = 0.2
+			global_regiment_recruit_speed = -0.5
+			infantry_cost = -0.10
+		
+}
+
+himeji_castle1 = {
+	
+			prestige = 0.5
+		
+}
+
+himeji_castle2 = {
+	
+			prestige = 0.5		
+			spy_offence = 0.1
+			global_spy_defence = 0.2
+		
+}
+
+himeji_castle3 = {
+	
+			prestige = 0.5	
+			spy_offence = 0.15
+			global_spy_defence = 0.25
+		
+}
+
+moai1 = {
+	
+			religious_unity = 0.05
+			tolerance_own = 0.5
+			nobles_loyalty_modifier = 0.05
+		
+}
+
+moai2 = {
+	
+			religious_unity = 0.10
+			tolerance_own = 1
+			nobles_loyalty_modifier = 0.1
+		
+}
+
+moai3 = {
+	
+			religious_unity = 0.25
+			tolerance_own = 1
+			tolerance_heretic = 1
+			nobles_loyalty_modifier = 0.15
+		
+}
+
+mount_fuji3 = {
+	
+			yearly_karma_decay = 0.1  #(buddhist)
+			prestige = 0.5
+		
+}
+
+tenochtitlan1 = {
+	
+			yearly_doom_reduction = 0.5
+		
+}
+
+tenochtitlan2 = {
+	
+			yearly_doom_reduction = 1
+		
+}
+
+tenochtitlan3 = {
+	
+			yearly_doom_reduction = 2
+		
+}
+
+notre_dame_cathedral1 = {
+	
+			papal_influence = 0.5
+			monthly_fervor_increase = 0.25
+			church_power_modifier = 0.05
+			tolerance_own = 0.5
+		
+}
+
+notre_dame_cathedral2 = {
+	
+			papal_influence = 1
+			monthly_fervor_increase = 0.5
+			church_power_modifier = 0.1
+			tolerance_own = 1
+		
+}
+
+notre_dame_cathedral3 = {
+	
+			papal_influence = 2
+			monthly_fervor_increase = 1
+			church_power_modifier = 0.15
+			tolerance_own = 2
+			religious_unity = 0.1
+		
+}
+
+shwedagon_pagoda1 = {
+	
+			church_loyalty_modifier = 0.05
+		
+}
+
+shwedagon_pagoda2 = {
+	
+			church_loyalty_modifier = 0.1
+			yearly_karma_decay = 0.05
+		
+}
+
+shwedagon_pagoda3 = {
+	
+			yearly_karma_decay = 0.1
+			church_loyalty_modifier = 0.15
+		
+}
+
+the_great_wall_of_china1 = {
+	
+		
+}
+
+the_great_wall_of_china2 = {
+	
+			hostile_attrition = 1
+			garrison_size = 0.15
+		
+}
+
+the_great_wall_of_china3 = {
+	
+			hostile_attrition = 2
+			garrison_size = 0.25
+		
+}
+
+ambras_castle1 = {
+	
+			prestige = 0.1
+			drill_gain_modifier = 0.1
+		
+}
+
+ambras_castle2 = {
+	
+			prestige = 0.25
+			drill_gain_modifier = 0.3
+		
+}
+
+ambras_castle3 = {
+	
+			prestige = 0.5
+			drill_gain_modifier = 0.5
+		
+}
+
+mesa_verde1 = {
+	
+			technology_cost = -0.05
+		
+}
+
+mesa_verde2 = {
+		
+			idea_cost = -0.05
+			technology_cost = -0.05
+		
+}
+
+mesa_verde3 = {
+	
+			idea_cost = -0.1
+			technology_cost = -0.1
+		
+}
+
+alhambra1 = {
+	
+			vassal_income = 0.1
+			reduced_liberty_desire = 5
+		
+}
+
+alhambra2 = {
+	
+			vassal_income = 0.1
+			reduced_liberty_desire = 5
+			diplomatic_reputation = 1
+		
+}
+
+alhambra3 = {
+	
+			administrative_efficiency = 0.05
+			vassal_income = 0.1
+			reduced_liberty_desire = 10
+			diplomatic_reputation = 1
+		
+}
+
+the_grand_palace1 = {
+	
+			yearly_absolutism = 0.25
+			governing_capacity_modifier = 0.05
+		
+}
+
+the_grand_palace2 = {
+	
+			yearly_absolutism = 0.5
+			governing_capacity_modifier = 0.1
+			vassal_forcelimit_bonus = 0.30
+		
+}
+
+the_grand_palace3 = {
+	
+			yearly_absolutism = 1
+			governing_capacity_modifier = 0.15
+			vassal_forcelimit_bonus = 0.5
+			ae_impact = -0.1
+		
+}
+
+bagan_temples1 = {
+	
+			yearly_karma_decay = 0.05
+			global_missionary_strength = 0.01
+		
+}
+
+bagan_temples2 = {
+	
+			yearly_karma_decay = 0.1
+			global_missionary_strength = 0.01
+			missionaries = 1
+		
+}
+
+bagan_temples3 = {
+	
+			yearly_karma_decay = 0.15
+			global_missionary_strength = 0.02
+			missionaries = 2
+		
+}
+
+ait_benhaddou1 = {
+	
+			caravan_power = 0.1
+		
+}
+
+ait_benhaddou2 = {
+	
+			caravan_power = 0.2
+			trade_efficiency = 0.05
+		
+}
+
+ait_benhaddou3 = {
+	
+			caravan_power = 0.33
+			trade_efficiency = 0.10
+			global_trade_power = 0.05
+		
+}
+
+registan_square1 = {
+	
+			monthly_piety_accelerator = 0.001
+			stability_cost_modifier = -0.1
+			enforce_religion_cost = -0.05
+		
+}
+
+registan_square2 = {
+	
+			monthly_piety_accelerator = 0.002
+			stability_cost_modifier = -0.15
+			enforce_religion_cost = -0.1
+		
+}
+
+registan_square3 = {
+	
+			monthly_piety_accelerator = 0.003
+			stability_cost_modifier = -0.25
+			enforce_religion_cost = -0.15
+		
+}
+
+jokhang_temple1 = {
+	
+			religious_unity = 0.05
+			missionary_maintenance_cost = -0.1
+			yearly_karma_decay = 0.01
+		
+}
+
+jokhang_temple2 = {
+	
+			religious_unity = 0.10
+			global_missionary_strength = 0.01
+			missionary_maintenance_cost = -0.2
+			yearly_karma_decay = 0.025
+		
+}
+
+jokhang_temple3 = {
+	
+			religious_unity = 0.25
+			global_missionary_strength = 0.02
+			missionary_maintenance_cost = -0.3
+			yearly_karma_decay = 0.05
+		
+}
+
+borobudur_temple1 = {
+	
+			culture_conversion_cost = -0.05
+		
+}
+
+borobudur_temple2 = {
+	
+			culture_conversion_cost = -0.1
+			global_unrest = -1
+		
+}
+
+borobudur_temple3 = {
+	
+			culture_conversion_cost = -0.25
+			global_unrest = -2
+			num_accepted_cultures = 1
+			global_autonomy = -0.05
+		
+}
+
+temple_of_confucius1 = {
+	
+			yearly_harmony = 0.25
+			prestige = 0.25
+		
+}
+
+temple_of_confucius2 = {
+	
+			yearly_harmony = 0.33
+			religious_unity = 0.25
+			prestige = 0.5
+		
+}
+
+temple_of_confucius3 = {
+	
+			yearly_harmony = 0.5
+			religious_unity = 0.5
+			prestige = 1
+		
+}
+
+murud_janjira1 = {
+	
+			naval_forcelimit_modifier = 0.1
+			naval_maintenance_modifier = -0.1
+		
+}
+
+murud_janjira2 = {
+	
+			naval_forcelimit_modifier = 0.2
+			naval_maintenance_modifier = -0.15
+			navy_tradition = 0.5
+		
+}
+
+murud_janjira3 = {
+	
+			naval_forcelimit_modifier = 0.3
+			naval_maintenance_modifier = -0.2
+			navy_tradition = 1
+			admiral_cost = -0.1
+		
+}
+
+pura_besakih1 = {
+	
+			brahmins_hindu_loyalty_modifier = 0.05
+			stability_cost_modifier = -0.05
+		
+}
+
+pura_besakih2 = {
+	
+			brahmins_hindu_loyalty_modifier = 0.1
+			stability_cost_modifier = -0.1
+			war_exhaustion = -0.02
+		
+}
+
+pura_besakih3 = {
+	
+			brahmins_hindu_loyalty_modifier = 0.15
+			stability_cost_modifier = -0.15
+			war_exhaustion = -0.05
+			global_unrest = -1
+		
+}
+
+kanbawzathadi_palace1 = {
+	
+			diplomatic_reputation = 1
+			dip_advisor_cost = -0.1
+		
+}
+
+kanbawzathadi_palace2 = {
+	
+			diplomatic_reputation = 1
+			diplomatic_upkeep = 1
+			dip_advisor_cost = -0.2
+		
+}
+
+kanbawzathadi_palace3 = {
+	
+			diplomatic_reputation = 1
+			diplomatic_upkeep = 2
+			advisor_cost = -0.2
+		
+}
+
+khami_ruins1 = {
+	
+			fabricate_claims_cost = -0.1
+		
+}
+
+khami_ruins2 = {
+	
+			technology_cost = -0.05
+			fabricate_claims_cost = -0.2
+		
+}
+
+khami_ruins3 = {
+	
+			technology_cost = -0.05
+			fabricate_claims_cost = -0.3
+		
+}
+
+prambanan_temple1 = {
+	
+			development_cost = -0.02
+			global_missionary_strength =  0.005
+		
+}
+
+prambanan_temple2 = {
+	
+			development_cost = -0.05
+			global_missionary_strength = 0.01
+		
+}
+
+prambanan_temple3 = {
+	
+			development_cost = -0.10
+			global_missionary_strength = 0.02
+			missionaries = 1
+		
+}
+
+inukshuk1 = {
+	
+			num_accepted_cultures = 1
+		
+}
+
+inukshuk2 = {
+	
+			num_accepted_cultures = 1
+			same_culture_advisor_cost = -0.15
+		
+}
+
+inukshuk3 = {
+	
+			num_accepted_cultures = 2
+			same_culture_advisor_cost = -0.2
+			promote_culture_cost = -0.15
+		
+}
+
+fire_temple_of_ateshgah1 = {
+	
+			discipline = 0.025
+			fire_damage_received = -0.05
+		
+}
+
+fire_temple_of_ateshgah2 = {
+	
+			discipline = 0.05
+			fire_damage_received = -0.1
+			culture_conversion_cost = -0.05
+		
+}
+
+fire_temple_of_ateshgah3 = {
+	
+			discipline = 0.1
+			fire_damage_received = -0.1
+			fire_damage = 0.05			
+			culture_conversion_cost = -0.1
+		
+}
+
+kiev_pechersk_lavra1 = {
+	
+			yearly_patriarch_authority = 0.001
+		
+}
+
+kiev_pechersk_lavra2 = {
+	
+			yearly_patriarch_authority = 0.002
+			tolerance_own = 1
+		
+}
+
+kiev_pechersk_lavra3 = {
+	
+			yearly_patriarch_authority = 0.005
+			tolerance_own = 2
+		
+}
+
+belem_tower1 = {
+	
+			global_trade_power = 0.05
+		
+}
+
+belem_tower2 = {
+	
+			global_trade_power = 0.1
+			global_sailors_modifier = 0.1
+		
+}
+
+belem_tower3 = {
+	
+			global_trade_power = 0.15
+			global_sailors_modifier = 0.25
+		
+}
+
+sankin_kotai_palaces1 = {
+	
+			war_taxes_cost_modifier = -0.5
+			prestige_from_land = 0.5
+		
+}
+
+sankin_kotai_palaces2 = {
+	
+			war_taxes_cost_modifier = -0.5
+			prestige_from_land = 1
+			general_cost = -0.1
+		
+}
+
+sankin_kotai_palaces3 = {
+	
+			war_taxes_cost_modifier = -1
+			prestige_from_land = 1
+			general_cost = -0.1
+		
+}
+
+mausoleum_at_halicarnassus1 = {
+	
+			prestige = 0.25
+			monthly_splendor = 0.5			
+		
+}
+
+mausoleum_at_halicarnassus2 = {
+	
+			prestige = 0.5
+			monthly_splendor = 1
+			monarch_lifespan = 0.05
+		
+}
+
+mausoleum_at_halicarnassus3 = {
+	
+			prestige = 1
+			monthly_splendor = 1.5
+			monarch_lifespan = 0.1
+		
+}
+
+heddal_stave_church1 = {
+	
+			stability_cost_modifier = -0.025
+		
+}
+
+heddal_stave_church2 = {
+	
+			stability_cost_modifier = -0.05
+			missionary_maintenance_cost = -0.1
+			missionaries = 1
+		
+}
+
+heddal_stave_church3 = {
+	
+			stability_cost_modifier = -0.1
+			missionary_maintenance_cost = -0.2
+			missionaries = 1
+		
+}
+
+versailles1 = {
+	
+			global_tax_modifier = 0.1
+			improve_relation_modifier = 0.1
+			nobles_loyalty_modifier = 0.05
+			nobles_influence_modifier = 0.05
+		
+}
+
+versailles2 = {
+	
+			global_tax_modifier = 0.15
+			improve_relation_modifier = 0.1
+			vassal_income = 0.1
+			nobles_loyalty_modifier = 0.1
+			nobles_influence_modifier = 0.1
+			monthly_golden_fleece_support = 0.1
+		
+}
+
+versailles3 = {
+	
+			global_tax_modifier = 0.2
+			improve_relation_modifier = 0.15
+			vassal_income = 0.2
+			nobles_loyalty_modifier = 0.15
+			nobles_influence_modifier = 0.1
+			monthly_golden_fleece_support = 0.2
+		
+}
+
+el_escorial1 = {
+	
+			global_autonomy = -0.01	
+			global_tariffs = 0.05
+			treasure_fleet_income = 0.05			
+		
+}
+
+el_escorial2 = {
+	
+			global_autonomy = -0.025
+			governing_capacity_modifier = 0.05
+			global_tariffs = 0.1
+			treasure_fleet_income = 0.1
+		
+}
+
+el_escorial3 = {
+	
+			global_autonomy = -0.05
+			governing_capacity_modifier = 0.1
+			global_tariffs = 0.2
+			treasure_fleet_income = 0.2
+		
+}
+
+potosi2 = {
+	
+			interest = -0.25
+		
+}
+
+potosi3 = {
+	
+			interest = -0.5
+		
+}
+
+kaaba1 = {
+	
+			prestige = 0.1
+			religious_unity = 0.1
+		
+}
+
+kaaba2 = {
+	
+			prestige = 0.25
+			religious_unity = 0.15
+			warscore_cost_vs_other_religion = -0.05
+		
+}
+
+kaaba3 = {
+	
+			prestige = 0.5
+			religious_unity = 0.2
+			warscore_cost_vs_other_religion = -0.1
+		
+}
+
+holy_city_jerusalem1 = {
+	
+			prestige = 0.1
+			global_heretic_missionary_strength = 0.01
+			monthly_fervor_increase = 0.25
+			church_power_modifier = 0.05
+			papal_influence = 0.25
+		
+}
+
+holy_city_jerusalem2 = {
+	
+			prestige = 0.25
+			global_heretic_missionary_strength = 0.02
+			monthly_fervor_increase = 0.5
+			church_power_modifier = 0.1
+			papal_influence = 0.5
+		
+}
+
+holy_city_jerusalem3 = {
+	
+			prestige = 0.5
+			global_heretic_missionary_strength = 0.03
+			missionaries = 1
+			monthly_fervor_increase = 1
+			church_power_modifier = 0.15
+			papal_influence = 1
+		
+}
+
+imperial_city_hue1 = {
+	
+			yearly_harmony = 0.25
+			legitimacy = 0.5
+			state_maintenance_modifier = -0.1
+		
+}
+
+imperial_city_hue2 = {
+	
+			yearly_harmony = 0.33
+			yearly_karma_decay = 0.1
+			legitimacy = 1
+			state_maintenance_modifier = -0.2
+			min_autonomy_in_territories = -0.05
+		
+}
+
+imperial_city_hue3 = {
+	
+			yearly_harmony = 0.5
+			yearly_karma_decay = 0.15
+			legitimacy = 1
+			state_maintenance_modifier = -0.25
+			min_autonomy_in_territories = -0.1
+		
+}
+
+baiturrahman_grand_mosque1 = {
+	
+			global_missionary_strength = 0.005
+			church_loyalty_modifier = 0.05
+		
+}
+
+baiturrahman_grand_mosque2 = {
+	
+			global_missionary_strength = 0.01
+			tolerance_own = 1
+			church_loyalty_modifier = 0.1
+		
+}
+
+baiturrahman_grand_mosque3 = {
+	
+			global_missionary_strength = 0.02
+			tolerance_own = 2
+			church_loyalty_modifier = 0.15
+		
+}
+
+bam_citadel1 = {
+	
+			caravan_power = 0.1			
+		
+}
+
+bam_citadel2 = {
+	
+			caravan_power = 0.2
+			merchants = 1
+		
+}
+
+bam_citadel3 = {
+	
+			caravan_power = 0.4
+			merchants = 1
+		
+}
+
+bran_castle1 = {
+	
+			rival_border_fort_maintenance = -0.15
+			global_garrison_growth = 0.1
+		
+}
+
+bran_castle2 = {
+	
+			rival_border_fort_maintenance = -0.2
+			global_garrison_growth = 0.2
+		
+}
+
+bran_castle3 = {
+	
+			rival_border_fort_maintenance = -0.3
+			global_garrison_growth = 0.3
+		
+}
+
+buda_castle1 = {
+	
+			global_institution_spread = 0.1
+		
+}
+
+buda_castle2 = {
+	
+			global_institution_spread = 0.2
+			embracement_cost = -0.05
+		
+}
+
+buda_castle3 = {
+	
+			global_institution_spread = 0.3
+			embracement_cost = -0.1
+			idea_cost = -0.05
+		
+}
+
+cahokia1 = {
+	
+			tribal_development_growth = 0.01			
+		
+}
+
+cahokia2 = {
+	
+			tribal_development_growth = 0.02
+			global_manpower_modifier = 0.1
+		
+}
+
+cahokia3 = {
+	
+			tribal_development_growth = 0.03
+			global_manpower_modifier = 0.2
+		
+}
+
+cartagena_de_indias1 = {
+	
+			global_ship_trade_power = 0.1
+		
+}
+
+cartagena_de_indias2 = {
+			
+			global_ship_trade_power = 0.2
+			prestige_from_naval = 0.5
+		
+}
+
+cartagena_de_indias3 = {
+	
+			global_ship_trade_power = 0.3
+			prestige_from_naval = 1
+		
+}
+
+chan_chan_citadel1 = {
+	
+			diplomatic_upkeep = 1
+			yearly_authority = 0.1
+			monthly_divine_authority = 0.05
+		
+}
+
+chan_chan_citadel2 = {
+	
+			diplomatic_upkeep = 1
+			yearly_authority = 0.2
+			monthly_divine_authority = 0.1
+		
+}
+
+chan_chan_citadel3 = {
+	
+			diplomatic_upkeep = 2
+			yearly_authority = 0.3
+			monthly_divine_authority = 0.15
+		
+}
+
+doges_palace1 = {
+	
+			reform_progress_growth = 0.1
+			republican_tradition = 0.1 
+		
+}
+
+doges_palace2 = {
+	
+			reform_progress_growth = 0.2
+			republican_tradition = 0.25 
+			monthly_authority_power = -0.03
+		
+}
+
+doges_palace3 = {
+	
+			reform_progress_growth = 0.3
+			republican_tradition = 0.5 
+			monthly_authority_power = -0.05
+		
+}
+
+duomo_milano1 = {
+	
+			papal_influence = 0.5
+			monthly_fervor_increase = 0.25
+			church_power_modifier = 0.05
+			global_religious_conversion_resistance = 0.15
+			church_loyalty_modifier = 0.05
+		
+}
+
+duomo_milano2 = {
+	
+			papal_influence = 1
+			monthly_fervor_increase = 0.5
+			church_power_modifier = 0.1
+			global_religious_conversion_resistance = 0.30
+			church_loyalty_modifier = 0.1
+		
+}
+
+duomo_milano3 = {
+	
+			papal_influence = 2
+			monthly_fervor_increase = 1
+			church_power_modifier = 0.15
+			global_religious_conversion_resistance = 0.5
+			church_loyalty_modifier = 0.15
+		
+}
+
+dutch_polders1 = {
+	
+			global_trade_goods_size_modifier = 0.05
+			burghers_loyalty_modifier = 0.05
+		
+}
+
+dutch_polders2 = {
+	
+			global_trade_goods_size_modifier = 0.05
+			burghers_loyalty_modifier = 0.1
+		
+}
+
+dutch_polders3 = {
+	
+			global_trade_goods_size_modifier = 0.1
+			burghers_loyalty_modifier = 0.15
+		
+}
+
+erdene_zuu1 = {
+	
+			religious_unity = 0.1
+			church_loyalty_modifier = 0.05
+			yearly_karma_decay = 0.01
+		
+}
+
+erdene_zuu2 = {
+	
+			horde_unity = 0.5
+			religious_unity = 0.2
+			church_loyalty_modifier = 0.1
+			yearly_karma_decay = 0.025
+		
+}
+
+erdene_zuu3 = {
+	
+			horde_unity = 1
+			religious_unity = 0.3
+			church_loyalty_modifier = 0.15
+			yearly_karma_decay = 0.05
+		
+}
+
+fuerte_del_morro1 = {
+	
+			naval_forcelimit_modifier = 0.1
+			overlord_naval_forcelimit_modifier = 0.1
+		
+}
+
+fuerte_del_morro2 = {
+				
+			naval_forcelimit_modifier = 0.2
+			overlord_naval_forcelimit_modifier = 0.2
+		
+}
+
+fuerte_del_morro3 = {
+				
+			naval_forcelimit_modifier = 0.3
+			overlord_naval_forcelimit_modifier = 0.3
+		
+}
+
+gyeongbok_palace1 = {
+	
+			advisor_cost = -0.05
+			global_autonomy = -0.025
+		
+}
+
+gyeongbok_palace2 = {
+	
+			advisor_cost = -0.1
+			monarch_admin_power = 1
+			global_autonomy = -0.05
+		
+}
+
+gyeongbok_palace3 = {
+	
+			advisor_cost = -0.2
+			monarch_admin_power = 2
+			global_autonomy = -0.1	
+		
+}
+
+holy_city_kairouan1 = {
+	
+			monthly_piety_accelerator = 0.001
+			institution_spread_from_true_faith = 0.2
+		
+}
+
+holy_city_kairouan2 = {
+	
+			monthly_piety_accelerator = 0.002
+			tolerance_own = 0.5
+			institution_spread_from_true_faith = 0.33
+		
+}
+
+holy_city_kairouan3 = {
+	
+			monthly_piety_accelerator = 0.003
+			tolerance_own = 1
+			institution_spread_from_true_faith = 0.5
+		
+}
+
+imam_hussein_al-abbas1 = {
+	
+			monthly_piety_accelerator = 0.001
+			global_heretic_missionary_strength = 0.01
+			church_loyalty_modifier = 0.05
+		
+}
+
+imam_hussein_al-abbas2 = {
+	
+			monthly_piety_accelerator = 0.002
+			global_heretic_missionary_strength = 0.02
+			church_loyalty_modifier = 0.1
+		
+}
+
+imam_hussein_al-abbas3 = {
+	
+			monthly_piety_accelerator = 0.003
+			global_heretic_missionary_strength = 0.03
+			church_loyalty_modifier = 0.15
+		
+}
+
+kilwa_city1 = {
+	
+			prestige = 0.25
+			global_ship_trade_power = 0.1
+		
+}
+
+kilwa_city2 = {
+	
+			prestige = 0.5
+			global_ship_trade_power = 0.2
+			placed_merchant_power = 2
+		
+}
+
+kilwa_city3 = {
+	
+			prestige = 1
+			global_ship_trade_power = 0.3
+			placed_merchant_power = 4
+		
+}
+
+krakow_cloth_hall1 = {
+	
+			merchants = 1
+		
+}
+
+krakow_cloth_hall2 = {
+	
+			merchants = 1
+			global_trade_power = 0.05
+		
+}
+
+krakow_cloth_hall3 = {
+	
+			merchants = 2
+			global_trade_power = 0.1
+		
+}
+
+maidan-e_naqsh-e_jahan1 = {
+	
+			legitimacy = 0.25
+			monthly_splendor = 0.5
+			prestige_per_development_from_conversion = 0.1
+		
+}
+
+maidan-e_naqsh-e_jahan2 = {
+	
+			legitimacy = 0.5
+			monthly_splendor = 1
+			prestige_per_development_from_conversion = 0.2
+		
+}
+
+maidan-e_naqsh-e_jahan3 = {
+	
+			legitimacy = 1
+			monthly_splendor = 1.5
+			prestige_per_development_from_conversion = 0.3
+		
+}
+
+malbork_castle1 = {
+	
+			legitimacy = 0.25
+			devotion = 0.25
+			mercenary_cost = -0.05
+			garrison_size = 0.1
+		
+}
+
+malbork_castle2 = {
+	
+			legitimacy = 0.5
+			devotion = 0.5
+			mercenary_cost = -0.05
+			garrison_size = 0.15
+		
+}
+
+malbork_castle3 = {
+	
+			legitimacy = 1
+			devotion = 1
+			mercenary_cost = -0.1
+			garrison_size = 0.25
+		
+}
+
+malta_forts1 = {
+	
+			warscore_cost_vs_other_religion = -0.05
+		
+}
+
+malta_forts2 = {
+	
+			warscore_cost_vs_other_religion = -0.1
+		
+}
+
+malta_forts3 = {
+	
+			warscore_cost_vs_other_religion = -0.15
+		
+}
+
+mehrangarh_fort1 = {
+	
+			prestige = 0.25
+		
+}
+
+mehrangarh_fort2 = {
+	
+			prestige = 0.5
+			advisor_cost = -0.1
+		
+}
+
+mehrangarh_fort3 = {
+	
+			prestige = 1
+			advisor_cost = -0.2
+			special_unit_forcelimit = 0.1
+		
+}
+
+nan_madoll1 = {
+	
+			global_colonial_growth = 10
+		
+}
+
+nan_madoll2 = {
+	
+			global_colonial_growth = 15
+			navy_tradition = 0.5
+		
+}
+
+nan_madoll3 = {
+	
+			global_colonial_growth = 25
+			navy_tradition = 1
+			colonist_placement_chance = 0.05
+		
+}
+
+qhapaq_nam1 = {
+	
+			yearly_authority = 0.1
+			monthly_divine_authority = 0.05
+			reinforce_speed = 0.1
+			trade_efficiency = 0.05
+		
+}
+
+qhapaq_nam2 = {
+	
+			yearly_authority = 0.2
+			monthly_divine_authority = 0.1
+			reinforce_speed = 0.2
+			trade_efficiency = 0.1
+		
+}
+
+qhapaq_nam3 = {
+	
+			yearly_authority = 0.3
+			monthly_divine_authority = 0.15
+			reinforce_speed = 0.33
+			trade_efficiency = 0.2
+		
+}
+
+rila_monasteries1 = {
+	
+			stability_cost_modifier = -0.1
+			religious_unity = 0.1
+			church_loyalty_modifier = 0.05
+		
+}
+
+rila_monasteries2 = {
+	
+			stability_cost_modifier = -0.2
+			religious_unity = 0.1
+			church_loyalty_modifier = 0.1
+		
+}
+
+rila_monasteries3 = {
+	
+			stability_cost_modifier = -0.3
+			religious_unity = 0.25
+			church_loyalty_modifier = 0.15
+		
+}
+
+churches_lalibela1 = {
+	
+			global_missionary_strength = 0.005
+			prestige = 0.25
+		
+}
+
+churches_lalibela2 = {
+	
+			global_missionary_strength = 0.01
+			missionary_maintenance_cost = -0.05
+			prestige = 0.5
+		
+}
+
+churches_lalibela3 = {
+	
+			global_missionary_strength = 0.02
+			missionary_maintenance_cost = -0.1
+			prestige = 1
+		
+}
+
+royal_palace_caserta1 = {
+	
+			prestige = 0.25
+			reform_progress_growth = 0.05
+		
+}
+
+royal_palace_caserta2 = {
+	
+			prestige = 0.5
+			reform_progress_growth = 0.1
+			governing_capacity = 50
+		
+}
+
+royal_palace_caserta3 = {
+	
+			prestige = 1
+			reform_progress_growth = 0.15
+			governing_capacity = 100
+		
+}
+
+san_antonio_missions1 = {
+	
+			global_heathen_missionary_strength = 0.01
+			institution_spread_from_true_faith = 0.1
+		
+}
+
+san_antonio_missions2 = {
+	
+			global_heathen_missionary_strength = 0.02
+			institution_spread_from_true_faith = 0.2
+		
+}
+
+san_antonio_missions3 = {
+	
+			global_heathen_missionary_strength = 0.03
+			institution_spread_from_true_faith = 0.3
+			missionaries = 1
+		
+}
+
+sankore_madrasah1 = {
+	
+			global_institution_spread = 0.15
+			church_loyalty_modifier = 0.05
+		
+}
+
+sankore_madrasah2 = {
+	
+			global_institution_spread = 0.3
+			technology_cost = -0.05
+			church_loyalty_modifier = 0.1
+		
+}
+
+sankore_madrasah3 = {
+	
+			global_institution_spread = 0.5
+			technology_cost = -0.1
+			church_loyalty_modifier = 0.15
+		
+}
+
+spiral_minaret_samarra1 = {
+	
+			global_missionary_strength = 0.01
+			prestige = 0.25
+			church_loyalty_modifier = 0.05
+		
+}
+
+spiral_minaret_samarra2 = {
+	
+			global_missionary_strength = 0.02
+			prestige = 0.5
+			church_loyalty_modifier = 0.1
+		
+}
+
+spiral_minaret_samarra3 = {
+	
+			global_missionary_strength = 0.03
+			prestige = 1
+			church_loyalty_modifier = 0.15
+		
+}
+
+sultan_ahmed_mosque1 = {
+	
+			prestige_per_development_from_conversion = 0.1
+			tolerance_own = 0.25
+		
+}
+
+sultan_ahmed_mosque2 = {
+	
+			prestige_per_development_from_conversion = 0.2
+			tolerance_own = 0.5
+		
+}
+
+sultan_ahmed_mosque3 = {
+	
+			prestige_per_development_from_conversion = 0.3
+			tolerance_own = 1
+		
+}
+
+tikal1 = {
+	
+			stability_cost_modifier = -0.1
+		
+}
+
+tikal2 = {
+	
+			stability_cost_modifier = -0.2
+		
+}
+
+tikal3 = {
+	
+			stability_cost_modifier = -0.3
+			global_unrest = -2
+		
+}
+
+tiwanaku1 = {
+	
+			yearly_authority = 0.1
+			monthly_divine_authority = 0.05
+			global_missionary_strength = 0.005
+		
+}
+
+tiwanaku2 = {
+	
+			yearly_authority = 0.2
+			monthly_divine_authority = 0.1
+			global_missionary_strength = 0.01
+			religious_unity = 0.15
+		
+}
+
+tiwanaku3 = {
+	
+			yearly_authority = 0.3
+			monthly_divine_authority = 0.15
+			global_missionary_strength = 0.02
+			religious_unity = 0.3
+		
+}
+
+tortuga_island1 = {
+	
+			privateer_efficiency = 0.2
+			capture_ship_chance = 0.1
+		
+}
+
+tortuga_island2 = {
+	
+			privateer_efficiency = 0.33
+			power_projection_from_insults = 0.5
+			capture_ship_chance = 0.2
+		
+}
+
+tortuga_island3 = {
+	
+			privateer_efficiency = 0.5
+			power_projection_from_insults = 1
+			capture_ship_chance = 0.3
+		
+}
+
+ulm_minster_great_project1 = {
+	
+			prestige = 0.25
+			church_loyalty_modifier = 0.05
+		
+}
+
+ulm_minster_great_project2 = {
+	
+			free_city_imperial_authority = 0.1
+			prestige = 0.5
+			tolerance_own = 0.5
+			church_loyalty_modifier = 0.1
+		
+}
+
+ulm_minster_great_project3 = {
+	
+			free_city_imperial_authority = 0.2
+			prestige = 1
+			tolerance_own = 1
+			church_loyalty_modifier = 0.15
+		
+}
+
+zacatecas_mine_city2 = {
+	
+			interest = -0.25
+		
+}
+
+zacatecas_mine_city3 = {
+	
+			interest = -0.5
+		
+}
+
+falun_copper_mine2 = {
+	
+			artillery_cost = -0.1
+		
+}
+
+falun_copper_mine3 = {
+	
+			artillery_cost = -0.2
+		
+}
+
+kronborg1 = {
+	
+			naval_tradition_from_trade = 0.25
+		
+}
+
+kronborg2 = {
+	
+			naval_tradition_from_trade = 0.5
+		
+}
+
+kronborg3 = {
+	
+			naval_tradition_from_trade = 1
+		
+}
+
+visby_city1 = {
+			
+			privateer_efficiency = 0.2	
+		
+}
+
+visby_city2 = {
+			
+			privateer_efficiency = 0.33
+			global_own_trade_power = 0.15
+		
+}
+
+visby_city3 = {
+			
+			privateer_efficiency = 0.5
+			global_own_trade_power = 0.25
+		
+}
+
+trakai_castle1 = {
+	
+			prestige = 0.25
+			monthly_splendor = 0.5
+			reform_progress_growth = 0.05
+		
+}
+
+trakai_castle2 = {
+	
+			prestige = 0.5
+			monthly_splendor = 1
+			reform_progress_growth = 0.1
+			advisor_pool = 1
+		
+}
+
+trakai_castle3 = {
+	
+			prestige = 1
+			monthly_splendor = 1.5
+			reform_progress_growth = 0.2
+			advisor_pool = 2
+		
+}
+
+salvador_da_bahia1 = {
+	
+			global_trade_power = 0.1
+			global_colonial_growth = 10
+		
+}
+
+salvador_da_bahia2 = {
+	
+			global_trade_power = 0.15
+			global_colonial_growth = 15
+		
+}
+
+salvador_da_bahia3 = {
+	
+			global_trade_power = 0.2
+			global_colonial_growth = 20
+		
+}
+
+mbanza_kongo1 = {
+	
+			institution_spread_from_true_faith = 0.2
+			reform_progress_growth = 0.1
+		
+}
+
+mbanza_kongo2 = {
+	
+			institution_spread_from_true_faith = 0.33
+			reform_progress_growth = 0.15
+			legitimacy = 0.5
+		
+}
+
+mbanza_kongo3 = {
+	
+			institution_spread_from_true_faith = 0.5
+			reform_progress_growth = 0.2
+			legitimacy = 1
+			allow_free_estate_privilege_revocation = yes
+		
+}
+
+harar_jugol1 = {
+				
+			prestige_per_development_from_conversion = 0.1
+		
+}
+
+harar_jugol2 = {
+	
+			stability_cost_modifier = -0.1
+			prestige_per_development_from_conversion = 0.2
+		
+}
+
+harar_jugol3 = {
+	
+			stability_cost_modifier = -0.25
+			prestige_per_development_from_conversion = 0.3
+		
+}
+
+dujiangyan1 = {
+	
+			global_monthly_devastation = -0.05
+		
+}
+
+palace_of_the_popes1 = {
+	
+			church_privilege_slots = 1 
+		
+}
+
+palace_of_the_popes2 = {
+	
+			church_privilege_slots = 1 
+			church_loyalty_modifier = 0.1
+			papal_influence = 1
+			church_power_modifier = 0.25
+			monthly_fervor_increase = 0.3
+		
+}
+
+palace_of_the_popes3 = {
+	
+			church_privilege_slots = 1 
+			church_loyalty_modifier = 0.15
+			papal_influence = 2
+			church_power_modifier = 0.33
+			monthly_fervor_increase = 0.5
+		
+}
+
+aljaferia_palace1 = {
+	
+			harsh_treatment_cost = -0.1
+			global_missionary_strength = 0.01
+		
+}
+
+aljaferia_palace2 = {
+	
+			harsh_treatment_cost = -0.25
+			global_missionary_strength = 0.01
+			global_religious_conversion_resistance = 0.25
+		
+}
+
+aljaferia_palace3 = {
+	
+			harsh_treatment_cost = -0.33
+			global_missionary_strength = 0.02
+			global_religious_conversion_resistance = 0.5
+		
+}
+
+divrigi_hospital_mosque1 = {
+	
+			reinforce_speed = 0.1
+		
+}
+
+divrigi_hospital_mosque2 = {
+	
+			monthly_piety_accelerator = 0.001
+			innovativeness_gain = 0.2
+			reinforce_speed = 0.1
+		
+}
+
+divrigi_hospital_mosque3 = {
+	
+			monthly_piety_accelerator = 0.001
+			innovativeness_gain = 0.33
+			reinforce_speed = 0.25
+		
+}
+
+st_basil_cathedral1 = {
+	
+			tolerance_own = 2
+		
+}
+
+st_basil_cathedral2 = {
+	
+			same_religion_advisor_cost = -0.1
+			tolerance_own = 2 
+			all_estate_loyalty_equilibrium = 0.05
+		
+}
+
+st_basil_cathedral3 = {
+	
+			same_religion_advisor_cost = -0.2
+			tolerance_own = 2 
+			all_estate_loyalty_equilibrium = 0.1
+		
+}
+
+imperial_city_kyoto1 = {
+	
+			reduced_liberty_desire = 5
+			legitimacy = 0.25
+		
+}
+
+imperial_city_kyoto2 = {
+	
+			all_estate_loyalty_equilibrium = 0.05
+			reduced_liberty_desire = 10 
+			legitimacy = 0.5
+}
+
+imperial_city_kyoto3 = {
+	
+			all_estate_loyalty_equilibrium = 0.1
+			reduced_liberty_desire = 10
+			max_absolutism = 10
+			legitimacy = 1
+		
+}
+
+kazan_kremlin1 = {
+	
+			great_project_upgrade_time = -0.1
+			global_autonomy = -0.025
+			garrison_damage = 0.5
+		
+}
+
+kazan_kremlin2 = {
+	
+			great_project_upgrade_time = -0.2
+			global_autonomy = -0.025
+			garrison_damage = 1
+}
+
+kazan_kremlin3 = {
+	
+			great_project_upgrade_time = -0.25
+			global_autonomy = -0.05
+			garrison_damage = 1
+
+		
+}
+
+golestan_palace1 = {
+	
+			monthly_persian_influence = 0.03
+			monthly_splendor = 1
+		
+}
+
+golestan_palace2 = {
+	
+			diplomatic_reputation = 1
+			monthly_persian_influence = 0.05
+			monthly_splendor = 1
+
+		
+}
+
+golestan_palace3 = {
+	
+			diplomatic_reputation = 2
+			monthly_persian_influence = 0.1
+			monthly_splendor = 2
+		
+}
+
+itchan_kala1 = {
+	
+			placed_merchant_power_modifier = 1
+			center_of_trade_upgrade_cost = -0.1
+		
+}
+
+itchan_kala2 = {
+	
+			placed_merchant_power_modifier = 1
+			center_of_trade_upgrade_cost = -0.2
+			reduced_trade_penalty_on_non_main_tradenode = 0.1
+
+		
+}
+
+itchan_kala3 = {
+	
+			placed_merchant_power_modifier = 1
+			center_of_trade_upgrade_cost = -0.2
+			reduced_trade_penalty_on_non_main_tradenode = 0.25 
+		
+}
+
+shah_rukn_e_alam_tomb1 = {
+	
+			tolerance_own = 1
+			relation_with_heretics = 10
+		
+}
+
+shah_rukn_e_alam_tomb2 = {
+	
+			tolerance_own = 1
+			relation_with_heretics = 20
+
+		
+}
+
+shah_rukn_e_alam_tomb3 = {
+	
+			tolerance_own = 2
+			relation_with_heretics = 20
+		
+}
+
+nizwa_fort1 = {
+	
+			autonomy_change_time = -0.15
+		
+}
+
+nizwa_fort2 = {
+	
+			autonomy_change_time = -0.25
+			max_absolutism = 5
+		
+}
+
+nizwa_fort3 = {
+	
+			autonomy_change_time = -0.25
+			all_estate_possible_privileges = 1
+			max_absolutism = 10
+		
+}
+
+city_of_sanaa1 = {
+	
+			mercantilism_cost = -0.1
+		
+}
+
+city_of_sanaa2 = {
+	
+			mercantilism_cost = -0.2
+
+		
+}
+
+city_of_sanaa3 = {
+	
+			mercantilism_cost = -0.33
+			merchants = 1
+		
+}
+
+al_azhar_university1 = {
+	
+			advisor_pool = 1
+			yearly_government_power = 0.25
+		
+}
+
+al_azhar_university2 = {
+	
+			advisor_pool = 1
+			idea_cost = -0.05
+			yearly_government_power = 0.5
+
+}
+
+al_azhar_university3 = {
+	
+			advisor_pool = 2
+			idea_cost = -0.05
+			yearly_government_power = 1
+		
+}
+
+venetian_arsenal_gp3 = {
+	
+			naval_forcelimit_modifier = 0.1
+			allowed_galleass_fraction = 0.25
+			has_galleass = yes
+		
+}
+
+amsterdam_bourse2 = {
+	
+			trade_company_investment_cost = -0.05
+		
+}
+
+amsterdam_bourse3 = {
+	
+			trade_company_investment_cost = -0.1
+		
+}
+
+golden_kremnica1 = {
+	
+			monthly_gold_inflation_modifier = -0.1
+			gold_depletion_chance_modifier = -0.1
+		
+}
+
+golden_kremnica2 = {
+	
+			monthly_gold_inflation_modifier = -0.2
+			gold_depletion_chance_modifier = -0.2
+			interest = -0.5
+		
+}
+
+golden_kremnica3 = {
+	
+			monthly_gold_inflation_modifier = -0.33
+			gold_depletion_chance_modifier = -0.33
+			interest = -1
+		
+}
+
+schonbrunn_palace1 = {
+	
+			diplomats = 1
+		
+}
+
+schonbrunn_palace2 = {
+	
+			chance_to_inherit = 0.05
+			diplomats = 1
+		
+}
+
+schonbrunn_palace3 = {
+	
+			chance_to_inherit = 0.1 
+			diplomats = 1
+			years_to_integrate_personal_union = -5
+		
+}
+
+tzintzuntzan1 = {
+	
+			diplomatic_reputation = 1
+			culture_conversion_time = -0.1
+		
+}
+
+tzintzuntzan2 = {
+	
+			blood_gain_modifier = 0.1
+			diplomatic_reputation = 1
+			culture_conversion_time = -0.2
+		
+}
+
+tzintzuntzan3 = {
+	
+			blood_gain_modifier = 0.25
+			diplomatic_reputation = 2
+			culture_conversion_time = -0.3
+			ignore_coring_distance = yes
+		
+}
+
+city_of_sarai1 = {
+	
+			horde_unity = 0.5
+			envoy_travel_time = -0.15
+		
+}
+
+city_of_sarai2 = {
+	
+			horde_unity = 0.5
+			envoy_travel_time = -0.15
+		
+}
+
+city_of_sarai3 = {
+	
+			horde_unity = 1 
+			envoy_travel_time = -0.25
+		
+}
+
+afaq_khoja_mausoleum1 = {
+	
+			monthly_piety_accelerator = 0.001
+			religious_unity = 0.25
+			church_loyalty_modifier = 0.05
+		
+}
+
+afaq_khoja_mausoleum2 = {
+	
+			monthly_piety_accelerator = 0.002
+			religious_unity = 0.33
+			church_loyalty_modifier = 0.1
+		
+}
+
+afaq_khoja_mausoleum3 = {
+	
+			monthly_piety_accelerator = 0.003
+			religious_unity = 0.5
+			church_loyalty_modifier = 0.15
+		
+}
+
+stpeters_cathedral1 = {
+	
+			appoint_cardinal_cost = -0.05
+			curia_powers_cost = -0.05			
+		
+}
+
+stpeters_cathedral2 = {
+	
+			appoint_cardinal_cost = -0.1
+			curia_powers_cost = -0.1
+			idea_cost = -0.05
+		
+}
+
+stpeters_cathedral3 = {
+	
+			appoint_cardinal_cost = -0.2
+			curia_powers_cost = -0.1
+			idea_cost = -0.1
+			church_influence_modifier = 0.1
+		
+}
+
+taj_mahal1 = {
+	
+			monthly_piety_accelerator = 0.001
+			prestige_decay = -0.005
+		
+}
+
+taj_mahal2 = {
+		
+			monthly_piety_accelerator = 0.002
+			prestige_decay = -0.005
+			monthly_splendor = 1
+		
+}
+
+taj_mahal3 = {
+	
+			monthly_piety_accelerator = 0.003
+			prestige_decay = -0.01
+			monthly_splendor = 2
+			power_projection_from_insults = 1
+		
+}
+
+golden_temple1 = {
+	
+			global_autonomy = -0.025
+		
+}
+
+golden_temple2 = {
+	
+			global_autonomy = -0.05
+		
+}
+
+golden_temple3 = {
+	
+			global_autonomy = -0.1
+			
+		
+}
+
+pyramid_of_cheops1 = {
+	
+			advisor_cost = -0.05
+			church_loyalty_modifier = 0.05
+		
+}
+
+pyramid_of_cheops2 = {
+	
+			advisor_cost = -0.1
+			church_loyalty_modifier = 0.1
+			idea_cost = -0.05			
+		
+}
+
+pyramid_of_cheops3 = {
+	
+			advisor_cost = -0.15
+			church_loyalty_modifier = 0.15
+			idea_cost = -0.05
+		
+}
+
+great_mosque_djenne1 = {
+	
+			monthly_piety_accelerator = 0.001
+			global_heathen_missionary_strength = 0.01
+		
+}
+
+great_mosque_djenne2 = {
+	
+			monthly_piety_accelerator = 0.002
+			global_heathen_missionary_strength = 0.02
+			missionaries = 1
+		
+}
+
+great_mosque_djenne3 = {
+	
+			monthly_piety_accelerator = 0.003
+			global_heathen_missionary_strength = 0.03
+			missionaries = 1
+		
+}
+
+bara_katra1 = {
+	
+			trade_steering = 0.05
+			global_ship_trade_power = 0.1
+			burghers_loyalty_modifier = 0.05
+			jains_loyalty_modifier = 0.05
+		
+}
+
+bara_katra2 = {
+	
+			trade_steering = 0.1
+			global_ship_trade_power = 0.1
+			burghers_loyalty_modifier = 0.1
+			jains_loyalty_modifier = 0.1
+		
+}
+
+bara_katra3 = {
+	
+			trade_steering = 0.2
+			global_ship_trade_power = 0.3
+			merchants = 1
+			burghers_loyalty_modifier = 0.15
+			jains_loyalty_modifier = 0.15
+		
+}
+
+brandenburg_gate1 = {
+	
+			monthly_militarized_society = 0.01
+			monthly_prussian_militarized_society_1 = 0.01
+			monthly_prussian_militarized_society_2 = 0.02
+			monthly_prussian_militarized_society_3 = 0.03
+			prestige_from_land = 0.5			
+		
+}
+
+brandenburg_gate2 = {
+	
+			monthly_militarized_society = 0.02	
+			prestige_from_land = 1
+			army_tradition_from_battle = 0.25
+			monthly_prussian_militarized_society_1 = 0.02
+			monthly_prussian_militarized_society_2 = 0.03
+			monthly_prussian_militarized_society_3 = 0.04
+		
+}
+
+brandenburg_gate3 = {
+	
+			monthly_militarized_society = 0.05
+			prestige_from_land = 1.5
+			army_tradition_from_battle = 0.5
+			monthly_prussian_militarized_society_1 = 0.05
+			monthly_prussian_militarized_society_2 = 0.075
+			monthly_prussian_militarized_society_3 = 0.1
+		
+}
+
+ellora_caves1 = {
+	
+			tolerance_own = 0.25
+			tolerance_heretic = 0.25
+			tolerance_heathen = 0.25
+			brahmins_hindu_loyalty_modifier = 0.05
+		
+}
+
+ellora_caves2 = {
+	
+			tolerance_own = 0.5
+			tolerance_heretic = 0.5
+			tolerance_heathen = 0.5
+			brahmins_hindu_loyalty_modifier = 0.1
+		
+}
+
+ellora_caves3 = {
+	
+			tolerance_own = 1
+			tolerance_heretic = 1
+			tolerance_heathen = 1
+			brahmins_hindu_loyalty_modifier = 0.15
+		
+}
+
+etchimiadzin_cathedral1 = {
+	
+			tolerance_own = 0.5
+			global_missionary_strength = 0.005
+			prestige_per_development_from_conversion = 0.1
+		
+}
+
+etchimiadzin_cathedral2 = {
+	
+			tolerance_own = 1
+			global_missionary_strength = 0.01
+			prestige_per_development_from_conversion = 0.2
+		
+}
+
+etchimiadzin_cathedral3 = {
+	
+			tolerance_own = 2
+			global_missionary_strength = 0.02
+			prestige_per_development_from_conversion = 0.3
+		
+}
+
+gomateshwara_statue1 = {
+	
+			tolerance_own = 0.25
+			tolerance_heretic = 0.25
+			tolerance_heathen = 0.25
+			tolerance_of_heretics_capacity = 0.25
+			tolerance_of_heathens_capacity = 0.25
+			diplomatic_reputation = 1
+		
+}
+
+gomateshwara_statue2 = {
+	
+			tolerance_own = 0.5
+			tolerance_heretic = 0.5
+			tolerance_heathen = 0.5
+			tolerance_of_heretics_capacity = 0.5
+			tolerance_of_heathens_capacity = 0.5
+			diplomatic_reputation = 1
+		
+}
+
+gomateshwara_statue3 = {
+	
+			tolerance_own = 1
+			tolerance_heretic = 1
+			tolerance_heathen = 1
+			tolerance_of_heretics_capacity = 1
+			tolerance_of_heathens_capacity = 1
+			diplomatic_reputation = 2
+		
+}
+
+chola_temples1 = {
+	
+			global_missionary_strength = 0.005
+			brahmins_hindu_loyalty_modifier = 0.05
+		
+}
+
+chola_temples2 = {
+	
+			global_missionary_strength = 0.01
+			culture_conversion_cost = -0.05
+			brahmins_hindu_loyalty_modifier = 0.1
+		
+}
+
+chola_temples3 = {
+	
+			global_missionary_strength = 0.02
+			culture_conversion_cost = -0.1
+			brahmins_hindu_loyalty_modifier = 0.15
+		
+}
+
+hampi1 = {
+	
+			prestige = 0.25
+			religious_unity = 0.1
+			all_estate_loyalty_equilibrium = 0.05
+		
+}
+
+hampi2 = {
+	
+			prestige = 0.5
+			religious_unity = 0.25
+			all_estate_loyalty_equilibrium = 0.1
+		
+}
+
+hampi3 = {
+	
+			prestige = 1
+			religious_unity = 0.25
+			all_estate_loyalty_equilibrium = 0.15
+		
+}
+
+prague1 = {
+	
+			tolerance_own = 0.25
+			tolerance_heretic = 0.25
+		
+}
+
+prague2 = {
+	
+			tolerance_own = 0.25
+			tolerance_heretic = 0.25
+			papal_influence = 0.5
+			monthly_fervor_increase = 0.25
+			church_power_modifier = 0.05
+		
+}
+
+prague3 = {
+	
+			tolerance_own = 0.5
+			tolerance_heretic = 0.5
+			papal_influence = 1
+			monthly_fervor_increase = 0.5
+			church_power_modifier = 0.1
+		
+}
+
+kashi_vishwanath1 = {
+	
+			brahmins_hindu_loyalty_modifier = 0.05
+		
+}
+
+kashi_vishwanath2 = {
+	
+			ae_impact = -0.05
+			brahmins_hindu_loyalty_modifier = 0.1
+		
+}
+
+kashi_vishwanath3 = {
+	
+			ae_impact = -0.1
+			brahmins_hindu_loyalty_modifier = 0.15
+		
+}
+
+khajuraho1 = {
+	
+			monthly_heir_claim_increase = 0.1
+		
+}
+
+khajuraho2 = {
+	
+			monthly_heir_claim_increase = 0.2
+			heir_chance = 0.33
+		
+}
+
+khajuraho3 = {
+	
+			monthly_heir_claim_increase = 0.3
+			heir_chance = 0.5
+		
+}
+
+porcelain_tower_nanjing1 = {
+	
+			meritocracy = 0.1
+			global_institution_spread = 0.1
+		
+}
+
+porcelain_tower_nanjing2 = {
+	
+			monthly_splendor = 2
+			innovativeness_gain = 0.5
+			num_accepted_cultures = 1
+		
+}
+
+porcelain_tower_nanjing3 = {
+	
+			monthly_splendor = 2
+			innovativeness_gain = 0.5
+			num_accepted_cultures = 2
+		
+}
+
+santa_maria_del_fiore1 = {
+	
+			monthly_splendor = 0.5
+			prestige_decay = -0.005
+		
+}
+
+santa_maria_del_fiore2 = {
+	
+			advisor_cost = -0.1
+			monthly_splendor = 1
+			prestige_decay = -0.01
+		
+}
+
+santa_maria_del_fiore3 = {
+	
+			advisor_cost = -0.2
+			monthly_splendor = 2
+			prestige_decay = -0.01
+		
+}
+
+sun_temple_konarak1 = {
+	
+			religious_unity = 0.1			
+		
+}
+
+sun_temple_konarak2 = {
+	
+			prestige_decay = -0.005
+			religious_unity = 0.15
+		
+}
+
+sun_temple_konarak3 = {
+	
+			prestige_decay = -0.01
+			religious_unity = 0.25
+		
+}
+
+swayambhunath1 = {
+	
+			church_loyalty_modifier = 0.05
+			brahmins_hindu_loyalty_modifier = 0.05
+		
+}
+
+swayambhunath2 = {
+	
+			yearly_karma_decay = 0.05
+			church_loyalty_modifier = 0.1
+			brahmins_hindu_loyalty_modifier = 0.1
+			global_heretic_missionary_strength = 0.01
+		
+}
+
+swayambhunath3 = {
+	
+			yearly_karma_decay = 0.1
+			church_loyalty_modifier = 0.15
+			brahmins_hindu_loyalty_modifier = 0.15
+			global_heretic_missionary_strength = 0.02
+		
+}
+
+white_house1 = {
+	
+			reform_progress_growth = 0.05
+			state_governing_cost = -0.05
+			reelection_cost = -0.05
+		
+}
+
+white_house2 = {
+	
+			reform_progress_growth = 0.1
+			state_governing_cost = -0.15
+			reelection_cost = -0.1
+		
+}
+
+white_house3 = {
+	
+			reform_progress_growth = 0.2
+			state_governing_cost = -0.25
+			reelection_cost = -0.1
+		
+}
+
+walls_benin1 = {
+	
+			prestige_from_land = 0.5
+			nobles_loyalty_modifier = 0.05
+		
+}
+
+walls_benin2 = {
+	
+			prestige_from_land = 1
+			global_prov_trade_power_modifier = 0.1
+			nobles_loyalty_modifier = 0.1
+		
+}
+
+walls_benin3 = {
+	
+			prestige_from_land = 1
+			global_prov_trade_power_modifier = 0.2
+			nobles_loyalty_modifier = 0.15
+		
+}
+
+winter_palace1 = {
+	
+			yearly_absolutism = 0.25
+			reform_progress_growth = 0.1
+		
+}
+
+winter_palace2 = {
+	
+			yearly_absolutism = 0.5
+			reform_progress_growth = 0.15
+		
+}
+
+winter_palace3 = {
+	
+			yearly_absolutism = 0.5
+			reform_progress_growth = 0.2
+			diplomatic_annexation_cost = -0.1
+		
+}
+
+edinburgh_castle1 = {
+	 
+			nobles_loyalty_modifier = 0.1
+		
+}
+
+edinburgh_castle3 = {
+	 
+			nobles_loyalty_modifier = 0.15
+			free_mil_policy = 1
+		
+}
+
+angevin_palace1 = {
+	
+			monthly_splendor = 1
+			legitimacy = 0.5
+		
+}
+
+angevin_palace2 = {
+	
+			monthly_splendor = 2
+			legitimacy = 1
+			max_absolutism = 5
+		
+}
+
+angevin_palace3 = {
+	
+			monthly_splendor = 3
+			legitimacy = 1
+			max_absolutism = 10
+			max_absolutism_effect = 0.05
+		
+}
+
+ME_aula_magna2 = {
+	
+			global_autonomy = -0.05
+			advisor_pool = 1
+		
+}
+
+ME_aula_magna3 = {
+	
+			global_autonomy = -0.05
+			advisor_pool = 1
+			free_dip_policy = 1
+			national_focus_years = -5
+		
+}
+
+kasteel_batavia2 = {
+	
+			has_voc_indiamen = yes
+			naval_forcelimit_modifier = 0.1
+			allowed_voc_indiamen_fraction = 0.1
+		
+}
+
+kasteel_batavia3 = {
+	
+			has_voc_indiamen = yes
+			naval_forcelimit_modifier = 0.2
+			allowed_voc_indiamen_fraction = 0.2
+		
+}
+
+ME_aachen_palace2 = {
+	
+			papal_influence = 1
+			reasons_to_elect = 15
+		
+}
+
+ME_aachen_palace3 = {
+	
+			max_absolutism_effect = 0.1
+			papal_influence = 1
+			reasons_to_elect = 25
+		
+}
+
+fu_sari_markets1 = {
+	
+			global_trade_power = 0.025
+		
+}
+
+fu_sari_markets2 = {
+	
+			global_trade_power = 0.05
+		
+}
+
+fu_sari_markets3 = {
+	
+			global_trade_power = 0.1
+		
+}
+
+fu_hormuz_toll3 = {
+	
+			merchants = 1  
+		
+}
+
+fu_mehmed_pasha_mosque1 = {
+	
+			monthly_piety = 0.001
+		
+}
+
+fu_mehmed_pasha_mosque2 = {
+	
+			monthly_piety = 0.0025
+		
+}
+
+fu_mehmed_pasha_mosque3 = {
+	
+			monthly_piety = 0.0025
+			culture_conversion_cost = -0.15
+		
+}
+
+fu_acemi_oglan3 = {
+	
+			free_leader_pool = 1 
+		
+}
+
+fu_holy_cross_cathedral1 = {
+	
+		
+}
+
+fu_holy_cross_cathedral2 = {
+	
+			papal_influence = 1
+			church_power_modifier = 0.2
+		
+}
+
+fu_holy_cross_cathedral3 = {
+	
+			papal_influence = 1
+			church_power_modifier = 0.25
+		
+}
+
+fu_vladislav_hall1 = {
+	
+			army_tradition = 0.1
+			legitimacy = 0.5
+		
+}
+
+fu_vladislav_hall2 = {
+	
+			army_tradition = 0.25
+			legitimacy = 1
+		
+}
+
+fu_vladislav_hall3 = {
+	
+			army_tradition = 0.5
+			legitimacy = 1
+			nobles_loyalty_modifier = 0.05
+		
+}
+
+fu_la_scala1 = {
+	
+			dip_advisor_cost = -0.20
+			yearly_absolutism = 0.5
+		
+}
+
+fu_la_scala2 = {
+	
+			dip_advisor_cost = -0.25
+			promote_culture_cost = -0.20
+			yearly_absolutism = 1
+		
+}
+
+fu_la_scala3 = {
+	
+			dip_advisor_cost = -0.5
+			max_absolutism = 10
+			promote_culture_cost = -0.3
+			yearly_absolutism = 1
+		
+}
+
+fu_escola_de_marina1 = {
+	
+			navy_tradition_decay = -0.005
+		
+}
+
+fu_escola_de_marina2 = {
+	
+			navy_tradition_decay = -0.005
+			naval_tradition_from_battle = 1			
+		
+}
+
+fu_escola_de_marina3 = {
+	
+			navy_tradition_decay = -0.005
+			naval_tradition_from_battle = 1
+			naval_tradition_from_trade = 1
+			admiral_skill_gain_modifier = 0.01 #apparently, as per 1.34 patch notes, this can be used on countries now too
+		
+}
+
+fu_kinkaku_ji1 = {
+	
+			tolerance_own = 1 
+		
+}
+
+fu_kinkaku_ji2 = {
+	
+			tolerance_own = 1 
+			church_loyalty_modifier = 0.05
+		
+}
+
+fu_kinkaku_ji3 = {
+	
+			tolerance_own = 1 
+			church_loyalty_modifier = 0.1
+			legitimacy = 1
+			republican_tradition = 0.33
+		
+}
+
+fu_venetian_arsenal2 = {
+	
+			naval_forcelimit_modifier = 0.1
+		
+}
+
+fu_venetian_arsenal3 = {
+	
+			naval_forcelimit_modifier = 0.15
+			ship_durability = 0.05
+		
+}
+
+fu_warsaw_palace1 = {
+	 
+			adm_tech_cost_modifier = -0.05 
+			stability_cost_modifier = -0.1
+			
+		
+}
+
+fu_warsaw_palace2 = {
+	
+			adm_tech_cost_modifier = -0.1
+			stability_cost_modifier = -0.2
+		
+}
+
+fu_warsaw_palace3 = {
+	
+			adm_tech_cost_modifier = -0.1
+			stability_cost_modifier = -0.25
+			administrative_efficiency = 0.05
+		
+}
+
+fu_arc_of_triumph1 = {
+	
+			prestige = 0.5
+			mil_tech_cost_modifier = -0.05
+			power_projection_from_insults = 0.5
+		
+}
+
+fu_arc_of_triumph2 = {
+	
+			prestige = 1 
+			mil_tech_cost_modifier = -0.1
+			possible_mil_policy = 1	
+			power_projection_from_insults = 0.5
+		
+}
+
+fu_arc_of_triumph3 = {
+	
+			prestige = 1 
+			mil_tech_cost_modifier = -0.1
+			possible_mil_policy = 1	
+			power_projection_from_insults = 1
+			max_revolutionary_zeal = 10 
+		
+}
+
+fu_terracotta_army1 = {
+	
+			land_maintenance_modifier = -0.05 
+		
+}
+
+fu_terracotta_army2 = {
+	
+			land_maintenance_modifier = -0.05
+			monarch_lifespan = 0.1
+			meritocracy = 0.25
+		
+}
+
+fu_terracotta_army3 = {
+	
+			land_maintenance_modifier = -0.05
+			monarch_lifespan = 0.15
+			meritocracy = 0.5
+		
+}
+
+fu_colossus1 = {
+	
+			sailor_maintenance_modifer = -0.05
+			global_ship_trade_power = 0.1
+		
+}
+
+fu_colossus2 = {
+	
+			sailor_maintenance_modifer = -0.1
+			global_ship_trade_power = 0.15
+		
+}
+
+fu_colossus3 = {
+	
+			sailor_maintenance_modifer = -0.15
+			global_ship_trade_power = 0.2
+		
+}
+
+fu_pharos_alexandria1 = {
+	
+			trade_range_modifier = 0.20
+			trade_efficiency = 0.05
+		
+}
+
+fu_pharos_alexandria2 = {
+	
+			trade_range_modifier = 0.25
+			trade_efficiency = 0.1
+			
+		
+}
+
+fu_pharos_alexandria3 = {
+	
+			trade_range_modifier = 0.25
+			trade_efficiency = 0.15
+			leader_naval_manuever = 1 
+		
+}
+
+fu_red_fort1 = {
+	
+			governing_capacity_modifier = 0.05
+		
+}
+
+fu_red_fort2 = {
+	
+			governing_capacity_modifier = 0.1 
+		
+}
+
+fu_red_fort3 = {
+	
+			governing_capacity_modifier = 0.15
+			core_creation = -0.05 #monkaS
+		
+}
+
+fu_globe_theatre1 = {
+	
+			dip_tech_cost_modifier = -0.05
+		
+}
+
+fu_globe_theatre2 = {
+	
+			dip_tech_cost_modifier = -0.1
+			promote_culture_cost = -0.25
+		
+}
+
+fu_globe_theatre3 = {
+	
+			country_diplomatic_power = 1
+			promote_culture_cost = -0.5
+			dip_tech_cost_modifier = -0.1
+		
+}
+
+fu_leaning_tower1 = {
+	
+			advisor_cost = -0.1
+		
+}
+
+fu_leaning_tower2 = {
+	
+			advisor_cost = -0.15
+		
+}
+
+fu_leaning_tower3 = {
+	
+			advisor_cost = -0.2 
+			possible_dip_policy = 1 
+		
+}
+
+fu_theodosian_walls2 = {
+	
+			garrison_size = 0.15
+		
+}
+
+fu_theodosian_walls3 = {
+	
+			garrison_size = 0.2
+		
+}
+
+fu_library_alexandria1 = {
+	
+			innovativeness_gain = 0.25
+			embracement_cost = -0.05 
+		
+}
+
+fu_library_alexandria2 = {
+	
+			innovativeness_gain = 0.5
+			embracement_cost = -0.1
+		
+}
+
+fu_library_alexandria3 = {
+	
+			innovativeness_gain = 0.5
+			embracement_cost = -0.1
+			administrative_efficiency = 0.025
+		
+}
+
+fu_kasbah_of_tunis3 = {
+	
+			merchants = 1
+		
+}
+
+fu_blue_mosque1 = {
+	
+			yearly_government_power = 0.25
+			legitimacy = 0.25
+		
+}
+
+fu_blue_mosque2 = {
+	
+			yearly_government_power = 0.3
+			legitimacy = 0.3
+		
+}
+
+fu_blue_mosque3 = {
+	
+			yearly_government_power = 0.3
+			legitimacy = 0.5
+		
+}
+
+fu_isfahan_city3 = {
+	
+			prestige_decay = -0.005
+		
+}
+
+fu_potala_palace1 = {
+	
+			yearly_karma_decay = 0.5
+		
+}
+
+fu_potala_palace2 = {
+	
+			yearly_karma_decay = 0.5
+			idea_cost = -0.025
+		
+}
+
+fu_potala_palace3 = {
+	
+			yearly_karma_decay = 0.5
+			idea_cost = -0.05
+		
+}
+
+fu_walls_of_ragusa3 = {
+	
+			mercantilism_cost = -0.1
+		
+}
+
+fu_foreign_quarters3 = {
+	
+			global_trade_power = 0.05
+		
+}
+
+fu_lingyin_temple3 = {
+	
+			harmonization_speed = 0.1
+		
+}
+
+fu_axum_obelisk1 = {
+		
+			church_loyalty_modifier = 0.05
+		
+}
+
+fu_axum_obelisk2 = {
+	
+			church_loyalty_modifier = 0.05
+		
+}
+
+fu_axum_obelisk3 = {
+	
+			church_loyalty_modifier = 0.05
+			tolerance_own = 1 
+		
+}
+
+fu_university_vienna1 = {
+	
+			embracement_cost = -0.05
+			innovativeness_gain = 0.20
+		
+}
+
+fu_university_vienna2 = {
+	
+			embracement_cost = -0.1
+			innovativeness_gain = 0.25
+		
+}
+
+fu_university_vienna3 = {
+	
+			embracement_cost = -0.1
+			innovativeness_gain = 0.25
+			monarch_admin_power = 1 
+		
+}
+
+fu_white_tower2 = {
+	
+			harsh_treatment_cost = -0.05
+		
+}
+
+fu_white_tower3 = {
+	
+			harsh_treatment_cost = -0.1
+			nobles_loyalty_modifier = 0.05
+		
+}
+
+fu_ali_qapu1 = {
+	
+			improve_relation_modifier = 0.1
+			envoy_travel_time = -0.15
+			reduced_liberty_desire_on_same_continent = 5
+		
+}
+
+fu_ali_qapu2 = {
+	
+			improve_relation_modifier = 0.15
+			envoy_travel_time = -0.2
+			reduced_liberty_desire_on_same_continent = 5
+		
+}
+
+fu_ali_qapu3 = {
+	
+			improve_relation_modifier = 0.2
+			envoy_travel_time = -0.25
+			reduced_liberty_desire_on_same_continent = 10
+		
+}
+
+fu_ishtar_gate1 = {
+	
+			heir_chance = 0.15
+		
+}
+
+fu_ishtar_gate2 = {
+	
+			heir_chance = 0.25
+		
+}
+
+fu_ishtar_gate3 = {
+	
+			heir_chance = 0.5
+			expand_administration_cost = -0.5
+		
+}
+
+fu_admiralty_amsterdam1 = {
+	
+			navy_tradition_decay = -0.005
+		
+}
+
+fu_admiralty_amsterdam2 = {
+	
+			navy_tradition_decay = -0.01
+		
+}
+
+fu_admiralty_amsterdam3 = {
+	
+			leader_naval_manuever = 1 
+			navy_tradition_decay = -0.01
+		
+}
+
+fu_topkapi_palace1 = {
+	
+			all_estate_loyalty_equilibrium = 0.05
+			yearly_corruption = -0.025
+			monthly_favor_modifier = 0.1
+		
+}
+
+fu_topkapi_palace2 = {
+	
+			all_estate_loyalty_equilibrium = 0.075
+			yearly_corruption = -0.03
+			monthly_favor_modifier = 0.15
+		
+}
+
+fu_topkapi_palace3 = {
+	
+			all_estate_loyalty_equilibrium = 0.1
+			yearly_corruption = -0.05
+			monthly_favor_modifier = 0.25
+		
+}
+
+EE_fountain_of_youth2 = {
+	 
+			monarch_lifespan = 0.25
+		
+}
+
+EE_fountain_of_youth3 = {
+	 
+			monarch_lifespan = 0.5
+		
+}
+
+EE_city_of_the_caesars2 = {
+	
+			mercantilism_cost = -0.05 
+		
+}
+
+EE_city_of_the_caesars3 = {
+	 
+			mercantilism_cost = -0.1
+		
+}
+
+EE_sierra_de_la_plata3 = {
+	 
+			global_tax_modifier = 0.1
+		
+}
+
+me_ulugh_beg_observatory1 = {
+	
+			innovativeness_gain = 0.1
+		
+}
+
+me_ulugh_beg_observatory2 = {
+	
+			innovativeness_gain = 0.2
+		
+}
+
+me_ulugh_beg_observatory3 = {
+	
+			innovativeness_gain = 0.5
+		
+}
+
+me_grand_palace1 = {
+	
+			legitimacy = 0.5
+			reduced_liberty_desire = 1
+		
+}
+
+me_grand_palace2 = {
+	
+			legitimacy = 1
+			reduced_liberty_desire = 2
+		
+}
+
+me_grand_palace3 = {
+	
+			legitimacy = 1
+			global_unrest = -1
+			reduced_liberty_desire = 40
+		
+}
+
+me_skull_pyramid1 = {
+	
+			global_unrest = -1
+			province_warscore_cost = -0.05
+		
+}
+
+me_skull_pyramid2 = {
+	
+			global_unrest = -1
+			province_warscore_cost = -0.1
+		
+}
+
+me_skull_pyramid3 = {
+	
+			global_unrest = -2
+			province_warscore_cost = -0.15
+		
+}
+
+tomb_timur1 = {
+	
+			yearly_patriarch_authority = 0.0025
+			relation_with_heretics = 15
+		
+}
+
+tomb_timur2 = {
+	
+			yearly_patriarch_authority = 0.005
+			church_loyalty_modifier = 0.05
+			relation_with_heretics = 15
+		
+}
+
+tomb_timur3 = {
+	
+			yearly_patriarch_authority = 0.01
+			church_loyalty_modifier = 0.1
+			relation_with_heretics = 20
+		
+}
+
+EE_spa_casa_de_contractation1 = {
+	
+			reduced_liberty_desire = 5
+		
+}
+
+EE_spa_casa_de_contractation2 = {
+	
+			reduced_liberty_desire = 10
+
+		
+}
+
+EE_spa_casa_de_contractation3 = {
+	
+			reduced_liberty_desire = 15
+			global_tariffs = 0.15
+		
+}
+
+me_schonbrunn_palace1 = {
+	
+			all_estate_loyalty_equilibrium = 0.05
+			diplomatic_reputation = 1
+			monthly_habsburg_glory_power = 0.1
+		
+}
+
+me_schonbrunn_palace2 = {
+	
+			all_estate_loyalty_equilibrium = 0.1
+			diplomatic_reputation = 1
+			monthly_habsburg_glory_power = 0.25
+		
+}
+
+me_schonbrunn_palace3 = {
+	
+			all_estate_loyalty_equilibrium = 0.1
+			diplomatic_reputation = 2
+			reasons_to_elect = 20
+			monthly_habsburg_glory_power = 0.5
+		
+}
+
+EE_Ireland_Lia_Fail1 = {
+	
+			monarch_admin_power = 1
+			monthly_splendor = 0.5
+		
+}
+
+EE_Ireland_Lia_Fail2 = {
+	 
+			monarch_admin_power = 1
+			monarch_diplomatic_power = 1
+			monthly_splendor = 0.75
+		
+}
+
+EE_Ireland_Lia_Fail3 = {
+	 
+			monarch_admin_power = 1
+			monarch_diplomatic_power = 1
+			monarch_military_power = 1
+			monthly_splendor = 1
+			no_stability_loss_on_monarch_death = yes
+		
+}
+
+mecca_cathedral1 = {
+	
+			global_missionary_strength = 0.01
+			manpower_in_true_faith_provinces = 0.10
+		
+}
+
+mecca_cathedral2 = {
+	
+			global_missionary_strength = 0.01
+			manpower_in_true_faith_provinces = 0.15
+			tolerance_own = 1
+			# warscore_cost_vs_other_religion = -0.05
+		
+}
+
+mecca_cathedral3 = {
+	
+			global_missionary_strength = 0.01
+			manpower_in_true_faith_provinces = 0.15
+			tolerance_own = 1 
+			# warscore_cost_vs_other_religion = -0.1 conditional for arabia
+			
+		
+}
+
+the_bock3 = {
+	 
+			defensiveness = 0.2
+			army_tradition = 0.5
+		
+}
+

@@ -1,0 +1,5 @@
+set_country_flag = dependencylost
+MTH = { set_country_flag = dependencylost }
+update_monuments_self = yes
+clr_country_flag = dependencylost
+MTH = { clr_country_flag = dependencylost }
