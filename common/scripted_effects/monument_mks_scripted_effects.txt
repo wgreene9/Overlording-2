@@ -2,7 +2,7 @@ check_mks_subject_monuments = {
 	hidden_effect = {
 		if = {
 			limit = {
-				2797 = { meroe_pyramids_modifier_trigger = yes }
+				2797 = { mks_meroe_pyramids_modifier_trigger = yes }
 				2797 = {
 					has_great_project = {
 						type = meroe_pyramids
@@ -26,7 +26,7 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = meroe_pyramids1
+							name = mks_meroe_pyramids1
 							duration = -1
 						}
 					}
@@ -35,7 +35,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				2797 = { meroe_pyramids_modifier_trigger = yes }
+				2797 = { mks_meroe_pyramids_modifier_trigger = yes }
 				2797 = {
 					has_great_project = {
 						type = meroe_pyramids
@@ -55,17 +55,17 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = meroe_pyramids2
+							name = mks_meroe_pyramids2
 							duration = -1
 						}
-						remove_country_modifier = meroe_pyramids1
+						remove_country_modifier = mks_meroe_pyramids1
 					}
 				}
 			}
 		}
 		if = {
 			limit = {
-				2797 = { meroe_pyramids_modifier_trigger = yes }
+				2797 = { mks_meroe_pyramids_modifier_trigger = yes }
 				2797 = {
 					has_great_project = {
 						type = meroe_pyramids
@@ -81,10 +81,10 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = meroe_pyramids3
+							name = mks_meroe_pyramids3
 							duration = -1
 						}
-						remove_country_modifier = meroe_pyramids2
+						remove_country_modifier = mks_meroe_pyramids2
 					}
 				}
 			}
@@ -92,7 +92,7 @@ check_mks_subject_monuments = {
 		if = {
 			limit = {
 				OR = {
-					2797 = { meroe_pyramids_modifier_trigger = no }
+					2797 = { mks_meroe_pyramids_modifier_trigger = no }
 					2797 = {
 						owner = {
 							has_country_flag = dependencylost
@@ -101,23 +101,23 @@ check_mks_subject_monuments = {
 				}
 			}
 			every_country = {
-				remove_country_modifier = meroe_pyramids1
-				remove_country_modifier = meroe_pyramids2
-				remove_country_modifier = meroe_pyramids3
+				remove_country_modifier = mks_meroe_pyramids1
+				remove_country_modifier = mks_meroe_pyramids2
+				remove_country_modifier = mks_meroe_pyramids3
 			}
 		}
 		if = {
 			limit = {
 				has_country_flag = subjectmonumentlost
 				OR ={
-					has_country_modifier = meroe_pyramids1
-					has_country_modifier = meroe_pyramids2
-					has_country_modifier = meroe_pyramids3
+					has_country_modifier = mks_meroe_pyramids1
+					has_country_modifier = mks_meroe_pyramids2
+					has_country_modifier = mks_meroe_pyramids3
 				}
 			}
-			remove_country_modifier = meroe_pyramids1
-			remove_country_modifier = meroe_pyramids2
-			remove_country_modifier = meroe_pyramids3
+			remove_country_modifier = mks_meroe_pyramids1
+			remove_country_modifier = mks_meroe_pyramids2
+			remove_country_modifier = mks_meroe_pyramids3
 		}
 		if = {
 			limit = {
@@ -2025,7 +2025,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				148 = { mt_athos_modifier_trigger = yes }
+				148 = { mks_mt_athos_modifier_trigger = yes }
 				148 = {
 					has_great_project = {
 						type = mt_athos
@@ -2049,7 +2049,7 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = mt_athos1
+							name = mks_mt_athos1
 							duration = -1
 						}
 					}
@@ -2058,7 +2058,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				148 = { mt_athos_modifier_trigger = yes }
+				148 = { mks_mt_athos_modifier_trigger = yes }
 				148 = {
 					has_great_project = {
 						type = mt_athos
@@ -2078,17 +2078,17 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = mt_athos2
+							name = mks_mt_athos2
 							duration = -1
 						}
-						remove_country_modifier = mt_athos1
+						remove_country_modifier = mks_mt_athos1
 					}
 				}
 			}
 		}
 		if = {
 			limit = {
-				148 = { mt_athos_modifier_trigger = yes }
+				148 = { mks_mt_athos_modifier_trigger = yes }
 				148 = {
 					has_great_project = {
 						type = mt_athos
@@ -2104,10 +2104,10 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = mt_athos3
+							name = mks_mt_athos3
 							duration = -1
 						}
-						remove_country_modifier = mt_athos2
+						remove_country_modifier = mks_mt_athos2
 					}
 				}
 			}
@@ -2115,7 +2115,7 @@ check_mks_subject_monuments = {
 		if = {
 			limit = {
 				OR = {
-					148 = { mt_athos_modifier_trigger = no }
+					148 = { mks_mt_athos_modifier_trigger = no }
 					148 = {
 						owner = {
 							has_country_flag = dependencylost
@@ -2124,23 +2124,23 @@ check_mks_subject_monuments = {
 				}
 			}
 			every_country = {
-				remove_country_modifier = mt_athos1
-				remove_country_modifier = mt_athos2
-				remove_country_modifier = mt_athos3
+				remove_country_modifier = mks_mt_athos1
+				remove_country_modifier = mks_mt_athos2
+				remove_country_modifier = mks_mt_athos3
 			}
 		}
 		if = {
 			limit = {
 				has_country_flag = subjectmonumentlost
 				OR ={
-					has_country_modifier = mt_athos1
-					has_country_modifier = mt_athos2
-					has_country_modifier = mt_athos3
+					has_country_modifier = mks_mt_athos1
+					has_country_modifier = mks_mt_athos2
+					has_country_modifier = mks_mt_athos3
 				}
 			}
-			remove_country_modifier = mt_athos1
-			remove_country_modifier = mt_athos2
-			remove_country_modifier = mt_athos3
+			remove_country_modifier = mks_mt_athos1
+			remove_country_modifier = mks_mt_athos2
+			remove_country_modifier = mks_mt_athos3
 		}
 		if = {
 			limit = {
@@ -2382,7 +2382,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				321 = { painted_churches_modifier_trigger = yes }
+				321 = { mks_painted_churches_modifier_trigger = yes }
 				321 = {
 					has_great_project = {
 						type = painted_churches
@@ -2406,7 +2406,7 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = painted_churches1
+							name = mks_painted_churches1
 							duration = -1
 						}
 					}
@@ -2415,7 +2415,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				321 = { painted_churches_modifier_trigger = yes }
+				321 = { mks_painted_churches_modifier_trigger = yes }
 				321 = {
 					has_great_project = {
 						type = painted_churches
@@ -2435,17 +2435,17 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = painted_churches2
+							name = mks_painted_churches2
 							duration = -1
 						}
-						remove_country_modifier = painted_churches1
+						remove_country_modifier = mks_painted_churches1
 					}
 				}
 			}
 		}
 		if = {
 			limit = {
-				321 = { painted_churches_modifier_trigger = yes }
+				321 = { mks_painted_churches_modifier_trigger = yes }
 				321 = {
 					has_great_project = {
 						type = painted_churches
@@ -2461,10 +2461,10 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = painted_churches3
+							name = mks_painted_churches3
 							duration = -1
 						}
-						remove_country_modifier = painted_churches2
+						remove_country_modifier = mks_painted_churches2
 					}
 				}
 			}
@@ -2472,7 +2472,7 @@ check_mks_subject_monuments = {
 		if = {
 			limit = {
 				OR = {
-					321 = { painted_churches_modifier_trigger = no }
+					321 = { mks_painted_churches_modifier_trigger = no }
 					321 = {
 						owner = {
 							has_country_flag = dependencylost
@@ -2481,23 +2481,23 @@ check_mks_subject_monuments = {
 				}
 			}
 			every_country = {
-				remove_country_modifier = painted_churches1
-				remove_country_modifier = painted_churches2
-				remove_country_modifier = painted_churches3
+				remove_country_modifier = mks_painted_churches1
+				remove_country_modifier = mks_painted_churches2
+				remove_country_modifier = mks_painted_churches3
 			}
 		}
 		if = {
 			limit = {
 				has_country_flag = subjectmonumentlost
 				OR ={
-					has_country_modifier = painted_churches1
-					has_country_modifier = painted_churches2
-					has_country_modifier = painted_churches3
+					has_country_modifier = mks_painted_churches1
+					has_country_modifier = mks_painted_churches2
+					has_country_modifier = mks_painted_churches3
 				}
 			}
-			remove_country_modifier = painted_churches1
-			remove_country_modifier = painted_churches2
-			remove_country_modifier = painted_churches3
+			remove_country_modifier = mks_painted_churches1
+			remove_country_modifier = mks_painted_churches2
+			remove_country_modifier = mks_painted_churches3
 		}
 		if = {
 			limit = {
@@ -6071,7 +6071,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				1816 = { imperial_gardens_modifier_trigger = yes }
+				1816 = { mks_imperial_gardens_modifier_trigger = yes }
 				1816 = {
 					has_great_project = {
 						type = imperial_gardens
@@ -6095,7 +6095,7 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = imperial_gardens1
+							name = mks_imperial_gardens1
 							duration = -1
 						}
 					}
@@ -6104,7 +6104,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				1816 = { imperial_gardens_modifier_trigger = yes }
+				1816 = { mks_imperial_gardens_modifier_trigger = yes }
 				1816 = {
 					has_great_project = {
 						type = imperial_gardens
@@ -6124,17 +6124,17 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = imperial_gardens2
+							name = mks_imperial_gardens2
 							duration = -1
 						}
-						remove_country_modifier = imperial_gardens1
+						remove_country_modifier = mks_imperial_gardens1
 					}
 				}
 			}
 		}
 		if = {
 			limit = {
-				1816 = { imperial_gardens_modifier_trigger = yes }
+				1816 = { mks_imperial_gardens_modifier_trigger = yes }
 				1816 = {
 					has_great_project = {
 						type = imperial_gardens
@@ -6150,10 +6150,10 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = imperial_gardens3
+							name = mks_imperial_gardens3
 							duration = -1
 						}
-						remove_country_modifier = imperial_gardens2
+						remove_country_modifier = mks_imperial_gardens2
 					}
 				}
 			}
@@ -6161,7 +6161,7 @@ check_mks_subject_monuments = {
 		if = {
 			limit = {
 				OR = {
-					1816 = { imperial_gardens_modifier_trigger = no }
+					1816 = { mks_imperial_gardens_modifier_trigger = no }
 					1816 = {
 						owner = {
 							has_country_flag = dependencylost
@@ -6170,23 +6170,23 @@ check_mks_subject_monuments = {
 				}
 			}
 			every_country = {
-				remove_country_modifier = imperial_gardens1
-				remove_country_modifier = imperial_gardens2
-				remove_country_modifier = imperial_gardens3
+				remove_country_modifier = mks_imperial_gardens1
+				remove_country_modifier = mks_imperial_gardens2
+				remove_country_modifier = mks_imperial_gardens3
 			}
 		}
 		if = {
 			limit = {
 				has_country_flag = subjectmonumentlost
 				OR ={
-					has_country_modifier = imperial_gardens1
-					has_country_modifier = imperial_gardens2
-					has_country_modifier = imperial_gardens3
+					has_country_modifier = mks_imperial_gardens1
+					has_country_modifier = mks_imperial_gardens2
+					has_country_modifier = mks_imperial_gardens3
 				}
 			}
-			remove_country_modifier = imperial_gardens1
-			remove_country_modifier = imperial_gardens2
-			remove_country_modifier = imperial_gardens3
+			remove_country_modifier = mks_imperial_gardens1
+			remove_country_modifier = mks_imperial_gardens2
+			remove_country_modifier = mks_imperial_gardens3
 		}
 		if = {
 			limit = {
@@ -10974,7 +10974,7 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = colosseum1
+							name = mks_colosseum1
 							duration = -1
 						}
 					}
@@ -11003,10 +11003,10 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = colosseum2
+							name = mks_colosseum2
 							duration = -1
 						}
-						remove_country_modifier = colosseum1
+						remove_country_modifier = mks_colosseum1
 					}
 				}
 			}
@@ -11029,10 +11029,10 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = colosseum3
+							name = mks_colosseum3
 							duration = -1
 						}
-						remove_country_modifier = colosseum2
+						remove_country_modifier = mks_colosseum2
 					}
 				}
 			}
@@ -11049,23 +11049,23 @@ check_mks_subject_monuments = {
 				}
 			}
 			every_country = {
-				remove_country_modifier = colosseum1
-				remove_country_modifier = colosseum2
-				remove_country_modifier = colosseum3
+				remove_country_modifier = mks_colosseum1
+				remove_country_modifier = mks_colosseum2
+				remove_country_modifier = mks_colosseum3
 			}
 		}
 		if = {
 			limit = {
 				has_country_flag = subjectmonumentlost
 				OR ={
-					has_country_modifier = colosseum1
-					has_country_modifier = colosseum2
-					has_country_modifier = colosseum3
+					has_country_modifier = mks_colosseum1
+					has_country_modifier = mks_colosseum2
+					has_country_modifier = mks_colosseum3
 				}
 			}
-			remove_country_modifier = colosseum1
-			remove_country_modifier = colosseum2
-			remove_country_modifier = colosseum3
+			remove_country_modifier = mks_colosseum1
+			remove_country_modifier = mks_colosseum2
+			remove_country_modifier = mks_colosseum3
 		}
 		if = {
 			limit = {
@@ -11664,7 +11664,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				192 = { beaune_hospices_modifier_trigger = yes }
+				192 = { mks_beaune_hospices_modifier_trigger = yes }
 				192 = {
 					has_great_project = {
 						type = beaune_hospices
@@ -11697,7 +11697,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				192 = { beaune_hospices_modifier_trigger = yes }
+				192 = { mks_beaune_hospices_modifier_trigger = yes }
 				192 = {
 					has_great_project = {
 						type = beaune_hospices
@@ -11727,7 +11727,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				192 = { beaune_hospices_modifier_trigger = yes }
+				192 = { mks_beaune_hospices_modifier_trigger = yes }
 				192 = {
 					has_great_project = {
 						type = beaune_hospices
@@ -11754,7 +11754,7 @@ check_mks_subject_monuments = {
 		if = {
 			limit = {
 				OR = {
-					192 = { beaune_hospices_modifier_trigger = no }
+					192 = { mks_beaune_hospices_modifier_trigger = no }
 					192 = {
 						owner = {
 							has_country_flag = dependencylost
@@ -11783,7 +11783,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				1878 = { aachen_cathedral_modifier_trigger = yes }
+				1878 = { mks_aachen_cathedral_modifier_trigger = yes }
 				1878 = {
 					has_great_project = {
 						type = aachen_cathedral
@@ -11807,7 +11807,7 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = aachen_cathedral1
+							name = mks_aachen_cathedral1
 							duration = -1
 						}
 					}
@@ -11816,7 +11816,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				1878 = { aachen_cathedral_modifier_trigger = yes }
+				1878 = { mks_aachen_cathedral_modifier_trigger = yes }
 				1878 = {
 					has_great_project = {
 						type = aachen_cathedral
@@ -11836,17 +11836,17 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = aachen_cathedral2
+							name = mks_aachen_cathedral2
 							duration = -1
 						}
-						remove_country_modifier = aachen_cathedral1
+						remove_country_modifier = mks_aachen_cathedral1
 					}
 				}
 			}
 		}
 		if = {
 			limit = {
-				1878 = { aachen_cathedral_modifier_trigger = yes }
+				1878 = { mks_aachen_cathedral_modifier_trigger = yes }
 				1878 = {
 					has_great_project = {
 						type = aachen_cathedral
@@ -11862,10 +11862,10 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = aachen_cathedral3
+							name = mks_aachen_cathedral3
 							duration = -1
 						}
-						remove_country_modifier = aachen_cathedral2
+						remove_country_modifier = mks_aachen_cathedral2
 					}
 				}
 			}
@@ -11873,7 +11873,7 @@ check_mks_subject_monuments = {
 		if = {
 			limit = {
 				OR = {
-					1878 = { aachen_cathedral_modifier_trigger = no }
+					1878 = { mks_aachen_cathedral_modifier_trigger = no }
 					1878 = {
 						owner = {
 							has_country_flag = dependencylost
@@ -11882,23 +11882,23 @@ check_mks_subject_monuments = {
 				}
 			}
 			every_country = {
-				remove_country_modifier = aachen_cathedral1
-				remove_country_modifier = aachen_cathedral2
-				remove_country_modifier = aachen_cathedral3
+				remove_country_modifier = mks_aachen_cathedral1
+				remove_country_modifier = mks_aachen_cathedral2
+				remove_country_modifier = mks_aachen_cathedral3
 			}
 		}
 		if = {
 			limit = {
 				has_country_flag = subjectmonumentlost
 				OR ={
-					has_country_modifier = aachen_cathedral1
-					has_country_modifier = aachen_cathedral2
-					has_country_modifier = aachen_cathedral3
+					has_country_modifier = mks_aachen_cathedral1
+					has_country_modifier = mks_aachen_cathedral2
+					has_country_modifier = mks_aachen_cathedral3
 				}
 			}
-			remove_country_modifier = aachen_cathedral1
-			remove_country_modifier = aachen_cathedral2
-			remove_country_modifier = aachen_cathedral3
+			remove_country_modifier = mks_aachen_cathedral1
+			remove_country_modifier = mks_aachen_cathedral2
+			remove_country_modifier = mks_aachen_cathedral3
 		}
 		if = {
 			limit = {
@@ -12021,7 +12021,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				1758 = { herrenhausen_gardens_modifier_trigger = yes }
+				1758 = { mks_herrenhausen_gardens_modifier_trigger = yes }
 				1758 = {
 					has_great_project = {
 						type = herrenhausen_gardens
@@ -12045,7 +12045,7 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = herrenhausen_gardens1
+							name = mks_herrenhausen_gardens1
 							duration = -1
 						}
 					}
@@ -12054,7 +12054,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				1758 = { herrenhausen_gardens_modifier_trigger = yes }
+				1758 = { mks_herrenhausen_gardens_modifier_trigger = yes }
 				1758 = {
 					has_great_project = {
 						type = herrenhausen_gardens
@@ -12074,17 +12074,17 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = herrenhausen_gardens2
+							name = mks_herrenhausen_gardens2
 							duration = -1
 						}
-						remove_country_modifier = herrenhausen_gardens1
+						remove_country_modifier = mks_herrenhausen_gardens1
 					}
 				}
 			}
 		}
 		if = {
 			limit = {
-				1758 = { herrenhausen_gardens_modifier_trigger = yes }
+				1758 = { mks_herrenhausen_gardens_modifier_trigger = yes }
 				1758 = {
 					has_great_project = {
 						type = herrenhausen_gardens
@@ -12100,10 +12100,10 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = herrenhausen_gardens3
+							name = mks_herrenhausen_gardens3
 							duration = -1
 						}
-						remove_country_modifier = herrenhausen_gardens2
+						remove_country_modifier = mks_herrenhausen_gardens2
 					}
 				}
 			}
@@ -12111,7 +12111,7 @@ check_mks_subject_monuments = {
 		if = {
 			limit = {
 				OR = {
-					1758 = { herrenhausen_gardens_modifier_trigger = no }
+					1758 = { mks_herrenhausen_gardens_modifier_trigger = no }
 					1758 = {
 						owner = {
 							has_country_flag = dependencylost
@@ -12120,27 +12120,27 @@ check_mks_subject_monuments = {
 				}
 			}
 			every_country = {
-				remove_country_modifier = herrenhausen_gardens1
-				remove_country_modifier = herrenhausen_gardens2
-				remove_country_modifier = herrenhausen_gardens3
+				remove_country_modifier = mks_herrenhausen_gardens1
+				remove_country_modifier = mks_herrenhausen_gardens2
+				remove_country_modifier = mks_herrenhausen_gardens3
 			}
 		}
 		if = {
 			limit = {
 				has_country_flag = subjectmonumentlost
 				OR ={
-					has_country_modifier = herrenhausen_gardens1
-					has_country_modifier = herrenhausen_gardens2
-					has_country_modifier = herrenhausen_gardens3
+					has_country_modifier = mks_herrenhausen_gardens1
+					has_country_modifier = mks_herrenhausen_gardens2
+					has_country_modifier = mks_herrenhausen_gardens3
 				}
 			}
-			remove_country_modifier = herrenhausen_gardens1
-			remove_country_modifier = herrenhausen_gardens2
-			remove_country_modifier = herrenhausen_gardens3
+			remove_country_modifier = mks_herrenhausen_gardens1
+			remove_country_modifier = mks_herrenhausen_gardens2
+			remove_country_modifier = mks_herrenhausen_gardens3
 		}
 		if = {
 			limit = {
-				1867 = { chillon_castle_modifier_trigger = yes }
+				1867 = { mks_chillon_castle_modifier_trigger = yes }
 				1867 = {
 					has_great_project = {
 						type = chillon_castle
@@ -12164,7 +12164,7 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = chillon_castle1
+							name = mks_chillon_castle1
 							duration = -1
 						}
 					}
@@ -12173,7 +12173,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				1867 = { chillon_castle_modifier_trigger = yes }
+				1867 = { mks_chillon_castle_modifier_trigger = yes }
 				1867 = {
 					has_great_project = {
 						type = chillon_castle
@@ -12193,17 +12193,17 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = chillon_castle2
+							name = mks_chillon_castle2
 							duration = -1
 						}
-						remove_country_modifier = chillon_castle1
+						remove_country_modifier = mks_chillon_castle1
 					}
 				}
 			}
 		}
 		if = {
 			limit = {
-				1867 = { chillon_castle_modifier_trigger = yes }
+				1867 = { mks_chillon_castle_modifier_trigger = yes }
 				1867 = {
 					has_great_project = {
 						type = chillon_castle
@@ -12219,10 +12219,10 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = chillon_castle3
+							name = mks_chillon_castle3
 							duration = -1
 						}
-						remove_country_modifier = chillon_castle2
+						remove_country_modifier = mks_chillon_castle2
 					}
 				}
 			}
@@ -12230,7 +12230,7 @@ check_mks_subject_monuments = {
 		if = {
 			limit = {
 				OR = {
-					1867 = { chillon_castle_modifier_trigger = no }
+					1867 = { mks_chillon_castle_modifier_trigger = no }
 					1867 = {
 						owner = {
 							has_country_flag = dependencylost
@@ -12239,23 +12239,23 @@ check_mks_subject_monuments = {
 				}
 			}
 			every_country = {
-				remove_country_modifier = chillon_castle1
-				remove_country_modifier = chillon_castle2
-				remove_country_modifier = chillon_castle3
+				remove_country_modifier = mks_chillon_castle1
+				remove_country_modifier = mks_chillon_castle2
+				remove_country_modifier = mks_chillon_castle3
 			}
 		}
 		if = {
 			limit = {
 				has_country_flag = subjectmonumentlost
 				OR ={
-					has_country_modifier = chillon_castle1
-					has_country_modifier = chillon_castle2
-					has_country_modifier = chillon_castle3
+					has_country_modifier = mks_chillon_castle1
+					has_country_modifier = mks_chillon_castle2
+					has_country_modifier = mks_chillon_castle3
 				}
 			}
-			remove_country_modifier = chillon_castle1
-			remove_country_modifier = chillon_castle2
-			remove_country_modifier = chillon_castle3
+			remove_country_modifier = mks_chillon_castle1
+			remove_country_modifier = mks_chillon_castle2
+			remove_country_modifier = mks_chillon_castle3
 		}
 		if = {
 			limit = {
@@ -12378,7 +12378,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				245 = { york_minster_modifier_trigger = yes }
+				245 = { mks_york_minster_modifier_trigger = yes }
 				245 = {
 					has_great_project = {
 						type = york_minster
@@ -12402,7 +12402,7 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = york_minster1
+							name = mks_york_minster1
 							duration = -1
 						}
 					}
@@ -12411,7 +12411,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				245 = { york_minster_modifier_trigger = yes }
+				245 = { mks_york_minster_modifier_trigger = yes }
 				245 = {
 					has_great_project = {
 						type = york_minster
@@ -12431,17 +12431,17 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = york_minster2
+							name = mks_york_minster2
 							duration = -1
 						}
-						remove_country_modifier = york_minster1
+						remove_country_modifier = mks_york_minster1
 					}
 				}
 			}
 		}
 		if = {
 			limit = {
-				245 = { york_minster_modifier_trigger = yes }
+				245 = { mks_york_minster_modifier_trigger = yes }
 				245 = {
 					has_great_project = {
 						type = york_minster
@@ -12457,10 +12457,10 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = york_minster3
+							name = mks_york_minster3
 							duration = -1
 						}
-						remove_country_modifier = york_minster2
+						remove_country_modifier = mks_york_minster2
 					}
 				}
 			}
@@ -12468,7 +12468,7 @@ check_mks_subject_monuments = {
 		if = {
 			limit = {
 				OR = {
-					245 = { york_minster_modifier_trigger = no }
+					245 = { mks_york_minster_modifier_trigger = no }
 					245 = {
 						owner = {
 							has_country_flag = dependencylost
@@ -12477,23 +12477,23 @@ check_mks_subject_monuments = {
 				}
 			}
 			every_country = {
-				remove_country_modifier = york_minster1
-				remove_country_modifier = york_minster2
-				remove_country_modifier = york_minster3
+				remove_country_modifier = mks_york_minster1
+				remove_country_modifier = mks_york_minster2
+				remove_country_modifier = mks_york_minster3
 			}
 		}
 		if = {
 			limit = {
 				has_country_flag = subjectmonumentlost
 				OR ={
-					has_country_modifier = york_minster1
-					has_country_modifier = york_minster2
-					has_country_modifier = york_minster3
+					has_country_modifier = mks_york_minster1
+					has_country_modifier = mks_york_minster2
+					has_country_modifier = mks_york_minster3
 				}
 			}
-			remove_country_modifier = york_minster1
-			remove_country_modifier = york_minster2
-			remove_country_modifier = york_minster3
+			remove_country_modifier = mks_york_minster1
+			remove_country_modifier = mks_york_minster2
+			remove_country_modifier = mks_york_minster3
 		}
 		if = {
 			limit = {
@@ -22493,7 +22493,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				1021 = { hongan_ji_modifier_trigger = yes }
+				1021 = { mks_hongan_ji_modifier_trigger = yes }
 				1021 = {
 					has_great_project = {
 						type = hongan_ji
@@ -22517,7 +22517,7 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = hongan_ji1
+							name = mks_hongan_ji1
 							duration = -1
 						}
 					}
@@ -22526,7 +22526,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				1021 = { hongan_ji_modifier_trigger = yes }
+				1021 = { mks_hongan_ji_modifier_trigger = yes }
 				1021 = {
 					has_great_project = {
 						type = hongan_ji
@@ -22546,17 +22546,17 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = hongan_ji2
+							name = mks_hongan_ji2
 							duration = -1
 						}
-						remove_country_modifier = hongan_ji1
+						remove_country_modifier = mks_hongan_ji1
 					}
 				}
 			}
 		}
 		if = {
 			limit = {
-				1021 = { hongan_ji_modifier_trigger = yes }
+				1021 = { mks_hongan_ji_modifier_trigger = yes }
 				1021 = {
 					has_great_project = {
 						type = hongan_ji
@@ -22572,10 +22572,10 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = hongan_ji3
+							name = mks_hongan_ji3
 							duration = -1
 						}
-						remove_country_modifier = hongan_ji2
+						remove_country_modifier = mks_hongan_ji2
 					}
 				}
 			}
@@ -22583,7 +22583,7 @@ check_mks_subject_monuments = {
 		if = {
 			limit = {
 				OR = {
-					1021 = { hongan_ji_modifier_trigger = no }
+					1021 = { mks_hongan_ji_modifier_trigger = no }
 					1021 = {
 						owner = {
 							has_country_flag = dependencylost
@@ -22592,23 +22592,23 @@ check_mks_subject_monuments = {
 				}
 			}
 			every_country = {
-				remove_country_modifier = hongan_ji1
-				remove_country_modifier = hongan_ji2
-				remove_country_modifier = hongan_ji3
+				remove_country_modifier = mks_hongan_ji1
+				remove_country_modifier = mks_hongan_ji2
+				remove_country_modifier = mks_hongan_ji3
 			}
 		}
 		if = {
 			limit = {
 				has_country_flag = subjectmonumentlost
 				OR ={
-					has_country_modifier = hongan_ji1
-					has_country_modifier = hongan_ji2
-					has_country_modifier = hongan_ji3
+					has_country_modifier = mks_hongan_ji1
+					has_country_modifier = mks_hongan_ji2
+					has_country_modifier = mks_hongan_ji3
 				}
 			}
-			remove_country_modifier = hongan_ji1
-			remove_country_modifier = hongan_ji2
-			remove_country_modifier = hongan_ji3
+			remove_country_modifier = mks_hongan_ji1
+			remove_country_modifier = mks_hongan_ji2
+			remove_country_modifier = mks_hongan_ji3
 		}
 		if = {
 			limit = {
@@ -24754,7 +24754,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				382 = { umayyad_mosque_modifier_trigger = yes }
+				382 = { mks_umayyad_mosque_modifier_trigger = yes }
 				382 = {
 					has_great_project = {
 						type = umayyad_mosque
@@ -24778,7 +24778,7 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = umayyad_mosque1
+							name = mks_umayyad_mosque1
 							duration = -1
 						}
 					}
@@ -24787,7 +24787,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				382 = { umayyad_mosque_modifier_trigger = yes }
+				382 = { mks_umayyad_mosque_modifier_trigger = yes }
 				382 = {
 					has_great_project = {
 						type = umayyad_mosque
@@ -24807,17 +24807,17 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = umayyad_mosque2
+							name = mks_umayyad_mosque2
 							duration = -1
 						}
-						remove_country_modifier = umayyad_mosque1
+						remove_country_modifier = mks_umayyad_mosque1
 					}
 				}
 			}
 		}
 		if = {
 			limit = {
-				382 = { umayyad_mosque_modifier_trigger = yes }
+				382 = { mks_umayyad_mosque_modifier_trigger = yes }
 				382 = {
 					has_great_project = {
 						type = umayyad_mosque
@@ -24833,10 +24833,10 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = umayyad_mosque3
+							name = mks_umayyad_mosque3
 							duration = -1
 						}
-						remove_country_modifier = umayyad_mosque2
+						remove_country_modifier = mks_umayyad_mosque2
 					}
 				}
 			}
@@ -24844,7 +24844,7 @@ check_mks_subject_monuments = {
 		if = {
 			limit = {
 				OR = {
-					382 = { umayyad_mosque_modifier_trigger = no }
+					382 = { mks_umayyad_mosque_modifier_trigger = no }
 					382 = {
 						owner = {
 							has_country_flag = dependencylost
@@ -24853,23 +24853,23 @@ check_mks_subject_monuments = {
 				}
 			}
 			every_country = {
-				remove_country_modifier = umayyad_mosque1
-				remove_country_modifier = umayyad_mosque2
-				remove_country_modifier = umayyad_mosque3
+				remove_country_modifier = mks_umayyad_mosque1
+				remove_country_modifier = mks_umayyad_mosque2
+				remove_country_modifier = mks_umayyad_mosque3
 			}
 		}
 		if = {
 			limit = {
 				has_country_flag = subjectmonumentlost
 				OR ={
-					has_country_modifier = umayyad_mosque1
-					has_country_modifier = umayyad_mosque2
-					has_country_modifier = umayyad_mosque3
+					has_country_modifier = mks_umayyad_mosque1
+					has_country_modifier = mks_umayyad_mosque2
+					has_country_modifier = mks_umayyad_mosque3
 				}
 			}
-			remove_country_modifier = umayyad_mosque1
-			remove_country_modifier = umayyad_mosque2
-			remove_country_modifier = umayyad_mosque3
+			remove_country_modifier = mks_umayyad_mosque1
+			remove_country_modifier = mks_umayyad_mosque2
+			remove_country_modifier = mks_umayyad_mosque3
 		}
 		if = {
 			limit = {
@@ -25111,7 +25111,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				2343 = { shibam_hadramawt_modifier_trigger = yes }
+				2343 = { mks_shibam_hadramawt_modifier_trigger = yes }
 				2343 = {
 					has_great_project = {
 						type = shibam_hadramawt
@@ -25135,7 +25135,7 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = shibam_hadramawt1
+							name = mks_shibam_hadramawt1
 							duration = -1
 						}
 					}
@@ -25144,7 +25144,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				2343 = { shibam_hadramawt_modifier_trigger = yes }
+				2343 = { mks_shibam_hadramawt_modifier_trigger = yes }
 				2343 = {
 					has_great_project = {
 						type = shibam_hadramawt
@@ -25164,17 +25164,17 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = shibam_hadramawt2
+							name = mks_shibam_hadramawt2
 							duration = -1
 						}
-						remove_country_modifier = shibam_hadramawt1
+						remove_country_modifier = mks_shibam_hadramawt1
 					}
 				}
 			}
 		}
 		if = {
 			limit = {
-				2343 = { shibam_hadramawt_modifier_trigger = yes }
+				2343 = { mks_shibam_hadramawt_modifier_trigger = yes }
 				2343 = {
 					has_great_project = {
 						type = shibam_hadramawt
@@ -25190,10 +25190,10 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = shibam_hadramawt3
+							name = mks_shibam_hadramawt3
 							duration = -1
 						}
-						remove_country_modifier = shibam_hadramawt2
+						remove_country_modifier = mks_shibam_hadramawt2
 					}
 				}
 			}
@@ -25201,7 +25201,7 @@ check_mks_subject_monuments = {
 		if = {
 			limit = {
 				OR = {
-					2343 = { shibam_hadramawt_modifier_trigger = no }
+					2343 = { mks_shibam_hadramawt_modifier_trigger = no }
 					2343 = {
 						owner = {
 							has_country_flag = dependencylost
@@ -25210,23 +25210,23 @@ check_mks_subject_monuments = {
 				}
 			}
 			every_country = {
-				remove_country_modifier = shibam_hadramawt1
-				remove_country_modifier = shibam_hadramawt2
-				remove_country_modifier = shibam_hadramawt3
+				remove_country_modifier = mks_shibam_hadramawt1
+				remove_country_modifier = mks_shibam_hadramawt2
+				remove_country_modifier = mks_shibam_hadramawt3
 			}
 		}
 		if = {
 			limit = {
 				has_country_flag = subjectmonumentlost
 				OR ={
-					has_country_modifier = shibam_hadramawt1
-					has_country_modifier = shibam_hadramawt2
-					has_country_modifier = shibam_hadramawt3
+					has_country_modifier = mks_shibam_hadramawt1
+					has_country_modifier = mks_shibam_hadramawt2
+					has_country_modifier = mks_shibam_hadramawt3
 				}
 			}
-			remove_country_modifier = shibam_hadramawt1
-			remove_country_modifier = shibam_hadramawt2
-			remove_country_modifier = shibam_hadramawt3
+			remove_country_modifier = mks_shibam_hadramawt1
+			remove_country_modifier = mks_shibam_hadramawt2
+			remove_country_modifier = mks_shibam_hadramawt3
 		}
 		if = {
 			limit = {
@@ -26420,7 +26420,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				4570 = { teotihuacan_modifier_trigger = yes }
+				4570 = { mks_teotihuacan_modifier_trigger = yes }
 				4570 = {
 					has_great_project = {
 						type = teotihuacan
@@ -26444,7 +26444,7 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = teotihuacan1
+							name = mks_teotihuacan1
 							duration = -1
 						}
 					}
@@ -26453,7 +26453,7 @@ check_mks_subject_monuments = {
 		}
 		if = {
 			limit = {
-				4570 = { teotihuacan_modifier_trigger = yes }
+				4570 = { mks_teotihuacan_modifier_trigger = yes }
 				4570 = {
 					has_great_project = {
 						type = teotihuacan
@@ -26473,17 +26473,17 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = teotihuacan2
+							name = mks_teotihuacan2
 							duration = -1
 						}
-						remove_country_modifier = teotihuacan1
+						remove_country_modifier = mks_teotihuacan1
 					}
 				}
 			}
 		}
 		if = {
 			limit = {
-				4570 = { teotihuacan_modifier_trigger = yes }
+				4570 = { mks_teotihuacan_modifier_trigger = yes }
 				4570 = {
 					has_great_project = {
 						type = teotihuacan
@@ -26499,10 +26499,10 @@ check_mks_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = teotihuacan3
+							name = mks_teotihuacan3
 							duration = -1
 						}
-						remove_country_modifier = teotihuacan2
+						remove_country_modifier = mks_teotihuacan2
 					}
 				}
 			}
@@ -26510,7 +26510,7 @@ check_mks_subject_monuments = {
 		if = {
 			limit = {
 				OR = {
-					4570 = { teotihuacan_modifier_trigger = no }
+					4570 = { mks_teotihuacan_modifier_trigger = no }
 					4570 = {
 						owner = {
 							has_country_flag = dependencylost
@@ -26519,23 +26519,23 @@ check_mks_subject_monuments = {
 				}
 			}
 			every_country = {
-				remove_country_modifier = teotihuacan1
-				remove_country_modifier = teotihuacan2
-				remove_country_modifier = teotihuacan3
+				remove_country_modifier = mks_teotihuacan1
+				remove_country_modifier = mks_teotihuacan2
+				remove_country_modifier = mks_teotihuacan3
 			}
 		}
 		if = {
 			limit = {
 				has_country_flag = subjectmonumentlost
 				OR ={
-					has_country_modifier = teotihuacan1
-					has_country_modifier = teotihuacan2
-					has_country_modifier = teotihuacan3
+					has_country_modifier = mks_teotihuacan1
+					has_country_modifier = mks_teotihuacan2
+					has_country_modifier = mks_teotihuacan3
 				}
 			}
-			remove_country_modifier = teotihuacan1
-			remove_country_modifier = teotihuacan2
-			remove_country_modifier = teotihuacan3
+			remove_country_modifier = mks_teotihuacan1
+			remove_country_modifier = mks_teotihuacan2
+			remove_country_modifier = mks_teotihuacan3
 		}
 		if = {
 			limit = {

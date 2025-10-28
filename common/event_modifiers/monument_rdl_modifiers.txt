@@ -516,19 +516,19 @@ pisatower3 = {
 		
 }
 
-colosseum1 = {
+rdl_colosseum1 = {
 	
 			province_warscore_cost = -0.05
 		
 }
 
-colosseum2 = {
+rdl_colosseum2 = {
 	
 			province_warscore_cost = -0.1
 		
 }
 
-colosseum3 = {
+rdl_colosseum3 = {
 	
 			province_warscore_cost = -0.15
 			can_claim_states = yes
@@ -604,21 +604,21 @@ cashel3 = {
 		
 }
 
-globe_theatre1 = {
+rdl_globe_theatre1 = {
 	
 			relation_with_same_culture = 5
 			years_of_nationalism = -5
 		
 }
 
-globe_theatre2 = {
+rdl_globe_theatre2 = {
 	
 			relation_with_same_culture = 10
 			years_of_nationalism = -10
 		
 }
 
-globe_theatre3 = {
+rdl_globe_theatre3 = {
 	
 			relation_with_same_culture = 15
 			years_of_nationalism = -15

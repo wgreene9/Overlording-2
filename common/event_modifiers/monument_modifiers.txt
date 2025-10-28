@@ -2745,6 +2745,7 @@ hampi3 = {
 
 prague1 = {
 	
+			imperial_authority_value = 0.05
 			tolerance_own = 0.25
 			tolerance_heretic = 0.25
 		
@@ -2752,6 +2753,7 @@ prague1 = {
 
 prague2 = {
 	
+			imperial_authority_value = 0.1
 			tolerance_own = 0.25
 			tolerance_heretic = 0.25
 			papal_influence = 0.5
@@ -2762,6 +2764,7 @@ prague2 = {
 
 prague3 = {
 	
+			imperial_authority_value = 0.15
 			tolerance_own = 0.5
 			tolerance_heretic = 0.5
 			papal_influence = 1

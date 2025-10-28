@@ -1,11 +1,11 @@
-meroe_pyramids1 = {
+mks_meroe_pyramids1 = {
 	
 			great_project_upgrade_time = -0.08
 			great_project_upgrade_cost = -0.04
 		
 }
 
-meroe_pyramids2 = {
+mks_meroe_pyramids2 = {
 	
 			great_project_upgrade_time = -0.16
 			great_project_upgrade_cost = -0.08
@@ -13,7 +13,7 @@ meroe_pyramids2 = {
 		
 }
 
-meroe_pyramids3 = {
+mks_meroe_pyramids3 = {
 	
 			great_project_upgrade_time = -0.32
 			great_project_upgrade_cost = -0.16
@@ -379,21 +379,21 @@ dura-europos3 = {
 		
 }
 
-mt_athos1 = {
+mks_mt_athos1 = {
 	
 			same_religion_advisor_cost = -0.05
 			monarch_lifespan = 0.05
 		
 }
 
-mt_athos2 = {
+mks_mt_athos2 = {
 	
 			same_religion_advisor_cost = -0.1
 			monarch_lifespan = 0.15
 		
 }
 
-mt_athos3 = {
+mks_mt_athos3 = {
 	
 			same_religion_advisor_cost = -0.2
 			monarch_lifespan = 0.25
@@ -443,21 +443,21 @@ carian3 = {
 		
 }
 
-painted_churches1 = {
+mks_painted_churches1 = {
 	
 			yearly_patriarch_authority = 0.001
 			sailors_recovery_speed = 0.05
 		
 }
 
-painted_churches2 = {
+mks_painted_churches2 = {
 	
 			yearly_patriarch_authority = 0.002
 			sailors_recovery_speed = 0.15
 		
 }
 
-painted_churches3 = {
+mks_painted_churches3 = {
 	
 			yearly_patriarch_authority = 0.003
 			sailors_recovery_speed = 0.25
@@ -1110,21 +1110,21 @@ ming_palace3 = {
 		
 }
 
-imperial_gardens1 = {
+mks_imperial_gardens1 = {
 	
 			monthly_splendor = 0.3
 			dip_advisor_cost = -0.05
 		
 }
 
-imperial_gardens2 = {
+mks_imperial_gardens2 = {
 	
 			monthly_splendor = 0.6
 			dip_advisor_cost = -0.1
 		
 }
 
-imperial_gardens3 = {
+mks_imperial_gardens3 = {
 	
 			monthly_splendor = 1
 			dip_advisor_cost = -0.2
@@ -1973,20 +1973,20 @@ sanluca3 = {
 		
 }
 
-colosseum1 = {
+mks_colosseum1 = {
 	
 			land_morale = 0.05
 		
 }
 
-colosseum2 = {
+mks_colosseum2 = {
 	
 			land_morale = 0.075
 			infantry_shock = 0.1
 		
 }
 
-colosseum3 = {
+mks_colosseum3 = {
 	
 			land_morale = 0.1
 			infantry_shock = 0.25
@@ -2103,38 +2103,38 @@ largoet3 = {
 		
 }
 
-beaune_hospices1 = {
+mks_beaune_hospices1 = {
 	
 			merc_maintenance_modifier = -0.05
 		
 }
 
-beaune_hospices2 = {
+mks_beaune_hospices2 = {
 	
 			merc_maintenance_modifier = -0.15
 		
 }
 
-beaune_hospices3 = {
+mks_beaune_hospices3 = {
 	
 			merc_maintenance_modifier = -0.25
 		
 }
 
-aachen_cathedral1 = {
+mks_aachen_cathedral1 = {
 	
 			imperial_authority = 0.05
 		
 }
 
-aachen_cathedral2 = {
+mks_aachen_cathedral2 = {
 	
 			core_creation = -0.05
 			imperial_authority = 0.15
 		
 }
 
-aachen_cathedral3 = {
+mks_aachen_cathedral3 = {
 	
 			core_creation = -0.1
 			imperial_authority = 0.25
@@ -2165,7 +2165,7 @@ holstentor3 = {
 		
 }
 
-herrenhausen_gardens1 = {
+mks_herrenhausen_gardens1 = {
 	
 			legitimacy = 1
 			dip_advisor_cost = -0.05
@@ -2173,7 +2173,7 @@ herrenhausen_gardens1 = {
 		
 }
 
-herrenhausen_gardens2 = {
+mks_herrenhausen_gardens2 = {
 	
 			legitimacy = 1
 			dip_advisor_cost = -0.15
@@ -2181,7 +2181,7 @@ herrenhausen_gardens2 = {
 		
 }
 
-herrenhausen_gardens3 = {
+mks_herrenhausen_gardens3 = {
 	
 			legitimacy = 1
 			dip_advisor_cost = -0.25
@@ -2189,20 +2189,20 @@ herrenhausen_gardens3 = {
 		
 }
 
-chillon_castle1 = {
+mks_chillon_castle1 = {
 	
 			nobles_loyalty_modifier = 0.05
 		
 }
 
-chillon_castle2 = {
+mks_chillon_castle2 = {
 	
 			nobles_loyalty_modifier = 0.075
 			free_navy_leader_pool = 1
 		
 }
 
-chillon_castle3 = {
+mks_chillon_castle3 = {
 	
 			nobles_loyalty_modifier = 0.1
 			free_navy_leader_pool = 2
@@ -2234,7 +2234,7 @@ chatham3 = {
 		
 }
 
-york_minster1 = {
+mks_york_minster1 = {
 	
 			papal_influence = 0.5
 			institution_spread_from_true_faith = 0.25
@@ -2242,7 +2242,7 @@ york_minster1 = {
 		
 }
 
-york_minster2 = {
+mks_york_minster2 = {
 	
 			papal_influence = 1
 			institution_spread_from_true_faith = 0.33
@@ -2250,7 +2250,7 @@ york_minster2 = {
 		
 }
 
-york_minster3 = {
+mks_york_minster3 = {
 	
 			papal_influence = 2
 			institution_spread_from_true_faith = 0.5
@@ -4053,14 +4053,14 @@ itsukushima3 = {
 		
 }
 
-hongan_ji1 = {
+mks_hongan_ji1 = {
 	
 			yearly_karma_decay = 0.02
 			advisor_pool = 1
 		
 }
 
-hongan_ji2 = {
+mks_hongan_ji2 = {
 	
 			yearly_karma_decay = 0.04
 			harsh_treatment_cost = -0.33
@@ -4069,7 +4069,7 @@ hongan_ji2 = {
 		
 }
 
-hongan_ji3 = {
+mks_hongan_ji3 = {
 	
 			yearly_karma_decay = 0.08
 			harsh_treatment_cost = -0.66
@@ -4473,21 +4473,21 @@ bazaar_tabriz3 = {
 		
 }
 
-umayyad_mosque1 = {
+mks_umayyad_mosque1 = {
 	
 			monthly_piety_accelerator = 0.001
 			manpower_in_true_faith_provinces = 0.025
 		
 }
 
-umayyad_mosque2 = {
+mks_umayyad_mosque2 = {
 	
 			monthly_piety_accelerator = 0.002
 			manpower_in_true_faith_provinces = 0.05
 		
 }
 
-umayyad_mosque3 = {
+mks_umayyad_mosque3 = {
 	
 			monthly_piety_accelerator = 0.003
 			manpower_in_true_faith_provinces = 0.1
@@ -4536,7 +4536,7 @@ sheikh_safi3 = {
 		
 }
 
-shibam_hadramawt1 = {
+mks_shibam_hadramawt1 = {
 	
 			build_time = -0.08
 			build_cost = -0.04
@@ -4544,7 +4544,7 @@ shibam_hadramawt1 = {
 		
 }
 
-shibam_hadramawt2 = {
+mks_shibam_hadramawt2 = {
 	
 			build_time = -0.16
 			build_cost = -0.08
@@ -4552,7 +4552,7 @@ shibam_hadramawt2 = {
 		
 }
 
-shibam_hadramawt3 = {
+mks_shibam_hadramawt3 = {
 	
 			build_time = -0.32
 			build_cost = -0.16
@@ -4778,7 +4778,7 @@ alamut3 = {
 		
 }
 
-teotihuacan1 = {
+mks_teotihuacan1 = {
 	
 			army_tradition = 0.5
 			land_morale = 0.05
@@ -4787,7 +4787,7 @@ teotihuacan1 = {
 		
 }
 
-teotihuacan2 = {
+mks_teotihuacan2 = {
 	
 			army_tradition = 1
 			land_morale = 0.075
@@ -4796,7 +4796,7 @@ teotihuacan2 = {
 		
 }
 
-teotihuacan3 = {
+mks_teotihuacan3 = {
 	
 			army_tradition = 2
 			land_morale = 0.1

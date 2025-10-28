@@ -1,4 +1,4 @@
-meroe_pyramids_modifier_trigger = { 
+mks_meroe_pyramids_modifier_trigger = { 
 culture_group = sudanese
 		province_is_or_accepts_culture = yes
 }
@@ -110,7 +110,7 @@ dura-europos_modifier_trigger = {
 
 }
 
-mt_athos_modifier_trigger = { 
+mks_mt_athos_modifier_trigger = { 
 province_is_or_accepts_religion = {
 			religion = orthodox
 		}
@@ -127,7 +127,7 @@ culture = greek
 		province_is_or_accepts_culture = yes
 }
 
-painted_churches_modifier_trigger = { 
+mks_painted_churches_modifier_trigger = { 
 province_is_or_accepts_religion_group = {
 			religion_group = christian
 		}
@@ -340,7 +340,7 @@ owner = {
 		}
 }
 
-imperial_gardens_modifier_trigger = { 
+mks_imperial_gardens_modifier_trigger = { 
 owner = {
 			has_reform = celestial_empire
 		}
@@ -644,7 +644,7 @@ OR = {
 		province_is_or_accepts_culture = yes
 }
 
-beaune_hospices_modifier_trigger = { 
+mks_beaune_hospices_modifier_trigger = { 
 OR = {
 			has_owner_culture = yes
 			owner = {
@@ -654,7 +654,7 @@ OR = {
 		}
 }
 
-aachen_cathedral_modifier_trigger = { 
+mks_aachen_cathedral_modifier_trigger = { 
 province_is_or_accepts_religion_group = {
 			religion_group = christian
 		}
@@ -670,7 +670,7 @@ culture_group = germanic
 		province_is_or_accepts_culture = yes
 }
 
-chillon_castle_modifier_trigger = { 
+mks_chillon_castle_modifier_trigger = { 
 
 }
 
@@ -678,7 +678,7 @@ chatham_modifier_trigger = {
 
 }
 
-york_minster_modifier_trigger = { 
+mks_york_minster_modifier_trigger = { 
 province_is_or_accepts_religion_group = {
 			religion_group = christian
 		}
@@ -1218,7 +1218,7 @@ culture_group = japanese_g
 		province_is_or_accepts_culture = yes
 }
 
-hongan_ji_modifier_trigger = { 
+mks_hongan_ji_modifier_trigger = { 
 culture_group = japanese_g
 		province_is_or_accepts_culture = yes
 }
@@ -1316,7 +1316,7 @@ bazaar_tabriz_modifier_trigger = {
 
 }
 
-umayyad_mosque_modifier_trigger = { 
+mks_umayyad_mosque_modifier_trigger = { 
 province_is_or_accepts_religion_group = {
 			religion_group = muslim
 		}
@@ -1334,7 +1334,7 @@ province_is_or_accepts_religion_group = {
 		}
 }
 
-shibam_hadramawt_modifier_trigger = { 
+mks_shibam_hadramawt_modifier_trigger = { 
 culture = yemeni_culture
 		province_is_or_accepts_culture = yes
 }
@@ -1396,7 +1396,7 @@ alamut_modifier_trigger = {
 
 }
 
-teotihuacan_modifier_trigger = { 
+mks_teotihuacan_modifier_trigger = { 
 culture_group = central_american
 		province_is_or_accepts_culture = yes
 }

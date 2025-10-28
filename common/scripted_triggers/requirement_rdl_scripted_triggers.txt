@@ -125,7 +125,7 @@ cashel_modifier_trigger = {
 
 }
 
-globe_theatre_modifier_trigger = { 
+rdl_globe_theatre_modifier_trigger = { 
 #famous for Shakespeare plays, this limitation represents that
 		accepted_culture = english
 		province_is_or_accepts_culture = yes

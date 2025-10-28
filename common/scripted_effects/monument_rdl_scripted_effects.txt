@@ -2882,7 +2882,7 @@ check_rdl_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = colosseum1
+							name = rdl_colosseum1
 							duration = -1
 						}
 					}
@@ -2911,10 +2911,10 @@ check_rdl_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = colosseum2
+							name = rdl_colosseum2
 							duration = -1
 						}
-						remove_country_modifier = colosseum1
+						remove_country_modifier = rdl_colosseum1
 					}
 				}
 			}
@@ -2937,10 +2937,10 @@ check_rdl_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = colosseum3
+							name = rdl_colosseum3
 							duration = -1
 						}
-						remove_country_modifier = colosseum2
+						remove_country_modifier = rdl_colosseum2
 					}
 				}
 			}
@@ -2957,23 +2957,23 @@ check_rdl_subject_monuments = {
 				}
 			}
 			every_country = {
-				remove_country_modifier = colosseum1
-				remove_country_modifier = colosseum2
-				remove_country_modifier = colosseum3
+				remove_country_modifier = rdl_colosseum1
+				remove_country_modifier = rdl_colosseum2
+				remove_country_modifier = rdl_colosseum3
 			}
 		}
 		if = {
 			limit = {
 				has_country_flag = subjectmonumentlost
 				OR ={
-					has_country_modifier = colosseum1
-					has_country_modifier = colosseum2
-					has_country_modifier = colosseum3
+					has_country_modifier = rdl_colosseum1
+					has_country_modifier = rdl_colosseum2
+					has_country_modifier = rdl_colosseum3
 				}
 			}
-			remove_country_modifier = colosseum1
-			remove_country_modifier = colosseum2
-			remove_country_modifier = colosseum3
+			remove_country_modifier = rdl_colosseum1
+			remove_country_modifier = rdl_colosseum2
+			remove_country_modifier = rdl_colosseum3
 		}
 		if = {
 			limit = {
@@ -3334,7 +3334,7 @@ check_rdl_subject_monuments = {
 		}
 		if = {
 			limit = {
-				236 = { globe_theatre_modifier_trigger = yes }
+				236 = { rdl_globe_theatre_modifier_trigger = yes }
 				236 = {
 					has_great_project = {
 						type = globe_theatre
@@ -3358,7 +3358,7 @@ check_rdl_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = globe_theatre1
+							name = rdl_globe_theatre1
 							duration = -1
 						}
 					}
@@ -3367,7 +3367,7 @@ check_rdl_subject_monuments = {
 		}
 		if = {
 			limit = {
-				236 = { globe_theatre_modifier_trigger = yes }
+				236 = { rdl_globe_theatre_modifier_trigger = yes }
 				236 = {
 					has_great_project = {
 						type = globe_theatre
@@ -3387,17 +3387,17 @@ check_rdl_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = globe_theatre2
+							name = rdl_globe_theatre2
 							duration = -1
 						}
-						remove_country_modifier = globe_theatre1
+						remove_country_modifier = rdl_globe_theatre1
 					}
 				}
 			}
 		}
 		if = {
 			limit = {
-				236 = { globe_theatre_modifier_trigger = yes }
+				236 = { rdl_globe_theatre_modifier_trigger = yes }
 				236 = {
 					has_great_project = {
 						type = globe_theatre
@@ -3413,10 +3413,10 @@ check_rdl_subject_monuments = {
 				owner = { 
 					overlord = {
 						add_country_modifier = {
-							name = globe_theatre3
+							name = rdl_globe_theatre3
 							duration = -1
 						}
-						remove_country_modifier = globe_theatre2
+						remove_country_modifier = rdl_globe_theatre2
 					}
 				}
 			}
@@ -3424,7 +3424,7 @@ check_rdl_subject_monuments = {
 		if = {
 			limit = {
 				OR = {
-					236 = { globe_theatre_modifier_trigger = no }
+					236 = { rdl_globe_theatre_modifier_trigger = no }
 					236 = {
 						owner = {
 							has_country_flag = dependencylost
@@ -3433,23 +3433,23 @@ check_rdl_subject_monuments = {
 				}
 			}
 			every_country = {
-				remove_country_modifier = globe_theatre1
-				remove_country_modifier = globe_theatre2
-				remove_country_modifier = globe_theatre3
+				remove_country_modifier = rdl_globe_theatre1
+				remove_country_modifier = rdl_globe_theatre2
+				remove_country_modifier = rdl_globe_theatre3
 			}
 		}
 		if = {
 			limit = {
 				has_country_flag = subjectmonumentlost
 				OR ={
-					has_country_modifier = globe_theatre1
-					has_country_modifier = globe_theatre2
-					has_country_modifier = globe_theatre3
+					has_country_modifier = rdl_globe_theatre1
+					has_country_modifier = rdl_globe_theatre2
+					has_country_modifier = rdl_globe_theatre3
 				}
 			}
-			remove_country_modifier = globe_theatre1
-			remove_country_modifier = globe_theatre2
-			remove_country_modifier = globe_theatre3
+			remove_country_modifier = rdl_globe_theatre1
+			remove_country_modifier = rdl_globe_theatre2
+			remove_country_modifier = rdl_globe_theatre3
 		}
 		if = {
 			limit = {
